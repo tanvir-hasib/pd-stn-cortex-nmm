@@ -1,0 +1,147 @@
+{
+  "M_connectome": {
+    "source": "ENIGMA Toolbox HCP strucMatrix_ctx (DK-68)",
+    "density": 0.30597014925373134,
+    "length_factor": 1.5,
+    "motor_strength": [
+      1.2086433771758558,
+      1.0833681363413334,
+      0.8485866367775836,
+      0.7852832257502979
+    ],
+    "passed": true
+  },
+  "N_stn_gpe": {
+    "fitted_off": {
+      "w_gs": 1.679,
+      "w_cs": 1.352,
+      "sig_bg": 0.541,
+      "k_d": 0.854,
+      "sig_slow": 0.305
+    },
+    "levodopa_factor": 0.76,
+    "peak_off_hz": 21.25,
+    "spearman_beta_vs_loop": 1.0,
+    "beta_on_over_off": 0.7692729830741882,
+    "rel_beta_off": 0.6255639791488647,
+    "rel_beta_on": 0.5717671513557434,
+    "passed": true
+  },
+  "O_coupling": {
+    "scan": [
+      {
+        "G": 0.10000000149011612,
+        "median_peak_hz": 8.5,
+        "frac_alpha": 1.0,
+        "E_min": 0.09533470124006271,
+        "E_max": 0.3772585391998291,
+        "finite": true
+      },
+      {
+        "G": 0.25,
+        "median_peak_hz": 9.0,
+        "frac_alpha": 1.0,
+        "E_min": 0.10363268107175827,
+        "E_max": 0.3753463625907898,
+        "finite": true
+      },
+      {
+        "G": 0.5,
+        "median_peak_hz": 9.0,
+        "frac_alpha": 1.0,
+        "E_min": 0.10801242291927338,
+        "E_max": 0.3701576292514801,
+        "finite": true
+      },
+      {
+        "G": 0.75,
+        "median_peak_hz": 9.0,
+        "frac_alpha": 1.0,
+        "E_min": 0.12211200594902039,
+        "E_max": 0.37411466240882874,
+        "finite": true
+      },
+      {
+        "G": 1.0,
+        "median_peak_hz": 9.5,
+        "frac_alpha": 1.0,
+        "E_min": 0.11345873773097992,
+        "E_max": 0.38472980260849,
+        "finite": true
+      },
+      {
+        "G": 1.5,
+        "median_peak_hz": 9.5,
+        "frac_alpha": 1.0,
+        "E_min": 0.11881381273269653,
+        "E_max": 0.3979375660419464,
+        "finite": true
+      }
+    ],
+    "G_range": [
+      0.10000000149011612,
+      1.5
+    ]
+  },
+  "P_bg_to_cortex": {
+    "G": 0.8000000007450581,
+    "sweep": [
+      {
+        "w_bc": 0.0,
+        "motor_off_on": 1.0072602033615112,
+        "motor_off_low": 0.9617258310317993,
+        "motor_abs_off_low": 0.9734618663787842,
+        "other_off_low": 0.9861908555030823,
+        "motor_rel_beta_off": 0.03711354359984398,
+        "motor_peak_off_hz": 9.0
+      },
+      {
+        "w_bc": 0.10000000149011612,
+        "motor_off_on": 0.9601496458053589,
+        "motor_off_low": 0.926263153553009,
+        "motor_abs_off_low": 0.9775896668434143,
+        "other_off_low": 0.9880985617637634,
+        "motor_rel_beta_off": 0.03628573566675186,
+        "motor_peak_off_hz": 9.25
+      },
+      {
+        "w_bc": 0.25,
+        "motor_off_on": 0.9104356169700623,
+        "motor_off_low": 1.0125346183776855,
+        "motor_abs_off_low": 1.0203595161437988,
+        "other_off_low": 0.988615095615387,
+        "motor_rel_beta_off": 0.03860292583703995,
+        "motor_peak_off_hz": 9.0
+      },
+      {
+        "w_bc": 0.5,
+        "motor_off_on": 1.1551291942596436,
+        "motor_off_low": 1.1471948623657227,
+        "motor_abs_off_low": 1.0028748512268066,
+        "other_off_low": 0.9946168661117554,
+        "motor_rel_beta_off": 0.04634680971503258,
+        "motor_peak_off_hz": 8.5
+      },
+      {
+        "w_bc": 1.0,
+        "motor_off_on": 1.1111401319503784,
+        "motor_off_low": 1.207595705986023,
+        "motor_abs_off_low": 0.9956344962120056,
+        "other_off_low": 0.9948297142982483,
+        "motor_rel_beta_off": 0.050945114344358444,
+        "motor_peak_off_hz": 7.25
+      },
+      {
+        "w_bc": 2.0,
+        "motor_off_on": 1.393436074256897,
+        "motor_off_low": 1.72287118434906,
+        "motor_abs_off_low": 1.2642630338668823,
+        "other_off_low": 1.011426329612732,
+        "motor_rel_beta_off": 0.044446952641010284,
+        "motor_peak_off_hz": 6.0
+      }
+    ],
+    "w_bc_cap": 0.5,
+    "bg_scale": 10.0
+  }
+}

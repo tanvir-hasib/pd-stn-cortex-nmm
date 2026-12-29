@@ -1,0 +1,63 @@
+{
+  "levodopa_invisible_all_conditions": true,
+  "largest_levodopa_max_abs_d_pred": 0.013183802366256714,
+  "cortical_control_max_abs_d_pred": 0.06596619635820389,
+  "contrasts": [
+    {
+      "contrast": "levodopa x0.82",
+      "max_abs_d_pred": 0.011026257649064064,
+      "d_pred_motor_beta": -0.002334177254766784,
+      "stn_beta_ratio_median": 0.8694266676902771,
+      "stn_beta_ratio_q25": 0.8618198037147522,
+      "stn_beta_ratio_q75": 0.8758867383003235
+    },
+    {
+      "contrast": "levodopa x0.76",
+      "max_abs_d_pred": 0.013183802366256714,
+      "d_pred_motor_beta": -0.002148982673567639,
+      "stn_beta_ratio_median": 0.8320481777191162,
+      "stn_beta_ratio_q25": 0.8227572441101074,
+      "stn_beta_ratio_q75": 0.8402118682861328
+    },
+    {
+      "contrast": "levodopa x0.71",
+      "max_abs_d_pred": 0.010615529492497444,
+      "d_pred_motor_beta": -0.0036004365881085374,
+      "stn_beta_ratio_median": 0.8026896715164185,
+      "stn_beta_ratio_q25": 0.7922975420951843,
+      "stn_beta_ratio_q75": 0.812193751335144
+    },
+    {
+      "contrast": "levodopa x0.76, w_bc 0",
+      "max_abs_d_pred": 0.0,
+      "d_pred_motor_beta": 0.0,
+      "stn_beta_ratio_median": 0.8348240852355957,
+      "stn_beta_ratio_q25": 0.8256216049194336,
+      "stn_beta_ratio_q75": 0.8425894975662231
+    },
+    {
+      "contrast": "levodopa x0.76, w_bc 0.5",
+      "max_abs_d_pred": 0.01303074136376381,
+      "d_pred_motor_beta": -0.007943687264098206,
+      "stn_beta_ratio_median": 0.829882025718689,
+      "stn_beta_ratio_q25": 0.8207874298095703,
+      "stn_beta_ratio_q75": 0.8388521671295166
+    },
+    {
+      "contrast": "cortical control: G - 0.2",
+      "max_abs_d_pred": 0.06596619635820389,
+      "d_pred_motor_beta": -0.02989208170911637,
+      "stn_beta_ratio_median": 1.0001620054244995,
+      "stn_beta_ratio_q25": 0.9984291195869446,
+      "stn_beta_ratio_q75": 1.002288579940796
+    }
+  ],
+  "p2_power": {
+    "n_pairs": 37,
+    "se_d": 0.16439898730535735,
+    "power_at_bound": 0.14282790892059793,
+    "bound_80pct_power": 0.48109805009149365,
+    "pairs_needed_at_bound": 96,
+    "smallest_bound_established": 0.33677765596499365
+  }
+}

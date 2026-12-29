@@ -1,0 +1,13 @@
+numpy
+scipy
+matplotlib
+torch  # install the CUDA build from pytorch.org for your GPU
+mne>=1.6
+nibabel
+scikit-learn
+jupyter
+sbi>=0.22
+joblib
+statsmodels
+h5py
+mne-bids

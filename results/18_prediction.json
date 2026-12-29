@@ -1,0 +1,321 @@
+{
+ "deviation": 7,
+ "config_hash": "b651ebf9e4ef",
+ "bands": {
+  "high": [
+   20.0,
+   30.0
+  ],
+  "full": [
+   13.0,
+   35.0
+  ]
+ },
+ "primary_band": "high",
+ "ceiling": {
+  "high": -0.009833148743632584,
+  "full": -0.011613900627103574
+ },
+ "half_stn_drop": -0.0376,
+ "model_off_level": {
+  "high": 0.10653128673488503,
+  "full": 0.147212763233394
+ },
+ "table": [
+  {
+   "band": "high",
+   "measure": "above background",
+   "g": 0.25,
+   "levodopa": "matched",
+   "change": -0.0002528301075443353,
+   "lo95": -0.0007286809596820478,
+   "hi95": 0.00014767629813993596
+  },
+  {
+   "band": "high",
+   "measure": "bare activity",
+   "g": 0.25,
+   "levodopa": "matched",
+   "change": -0.0011312524368690864,
+   "lo95": -0.0016646586848928975,
+   "hi95": -0.0006297009321828426
+  },
+  {
+   "band": "full",
+   "measure": "above background",
+   "g": 0.25,
+   "levodopa": "matched",
+   "change": -0.0002640178882560317,
+   "lo95": -0.000495486172949999,
+   "hi95": -6.863811370391289e-05
+  },
+  {
+   "band": "full",
+   "measure": "bare activity",
+   "g": 0.25,
+   "levodopa": "matched",
+   "change": -0.0011433923818168674,
+   "lo95": -0.0014375201397036185,
+   "hi95": -0.0008425723142211856
+  },
+  {
+   "band": "high",
+   "measure": "above background",
+   "g": 0.25,
+   "levodopa": "strongest",
+   "change": -0.0003202526698521429,
+   "lo95": -0.0007995690974923123,
+   "hi95": 9.235855436987796e-05
+  },
+  {
+   "band": "high",
+   "measure": "bare activity",
+   "g": 0.25,
+   "levodopa": "strongest",
+   "change": -0.0010726914033616687,
+   "lo95": -0.0017813497202680349,
+   "hi95": -0.0003921839390111577
+  },
+  {
+   "band": "full",
+   "measure": "above background",
+   "g": 0.25,
+   "levodopa": "strongest",
+   "change": -0.0004053234902319551,
+   "lo95": -0.0005852130524090296,
+   "hi95": -0.00023567184891640645
+  },
+  {
+   "band": "full",
+   "measure": "bare activity",
+   "g": 0.25,
+   "levodopa": "strongest",
+   "change": -0.0016694958270732964,
+   "lo95": -0.002069405724367859,
+   "hi95": -0.001279691055660656
+  },
+  {
+   "band": "high",
+   "measure": "above background",
+   "g": 0.5,
+   "levodopa": "matched",
+   "change": 0.0001077569733291434,
+   "lo95": -0.0002469463779016512,
+   "hi95": 0.00044135152875514805
+  },
+  {
+   "band": "high",
+   "measure": "bare activity",
+   "g": 0.5,
+   "levodopa": "matched",
+   "change": -0.0019737330441421627,
+   "lo95": -0.002713001257336862,
+   "hi95": -0.0011589498906516144
+  },
+  {
+   "band": "full",
+   "measure": "above background",
+   "g": 0.5,
+   "levodopa": "matched",
+   "change": -0.0005587699009242303,
+   "lo95": -0.0007757982297787144,
+   "hi95": -0.00036755409540954016
+  },
+  {
+   "band": "full",
+   "measure": "bare activity",
+   "g": 0.5,
+   "levodopa": "matched",
+   "change": -0.002845857171205543,
+   "lo95": -0.0034678375379602238,
+   "hi95": -0.00219658015903245
+  },
+  {
+   "band": "high",
+   "measure": "above background",
+   "g": 0.5,
+   "levodopa": "strongest",
+   "change": 0.00018250639040648178,
+   "lo95": -0.00024870699514961225,
+   "hi95": 0.0005980628168953857
+  },
+  {
+   "band": "high",
+   "measure": "bare activity",
+   "g": 0.5,
+   "levodopa": "strongest",
+   "change": -0.00274347663853187,
+   "lo95": -0.003788468570223169,
+   "hi95": -0.0016904095931462
+  },
+  {
+   "band": "full",
+   "measure": "above background",
+   "g": 0.5,
+   "levodopa": "strongest",
+   "change": -0.0009020643123764062,
+   "lo95": -0.0011663330302821675,
+   "hi95": -0.0006695146511674166
+  },
+  {
+   "band": "full",
+   "measure": "bare activity",
+   "g": 0.5,
+   "levodopa": "strongest",
+   "change": -0.004520150612489576,
+   "lo95": -0.005318746480754612,
+   "hi95": -0.0037030964309087058
+  },
+  {
+   "band": "high",
+   "measure": "above background",
+   "g": 0.75,
+   "levodopa": "matched",
+   "change": -4.1929009305306855e-05,
+   "lo95": -0.00044140703047040056,
+   "hi95": 0.00033458948050019637
+  },
+  {
+   "band": "high",
+   "measure": "bare activity",
+   "g": 0.75,
+   "levodopa": "matched",
+   "change": -0.0037826674190143336,
+   "lo95": -0.004769764839484392,
+   "hi95": -0.0027282411344887168
+  },
+  {
+   "band": "full",
+   "measure": "above background",
+   "g": 0.75,
+   "levodopa": "matched",
+   "change": -0.0008035735364630556,
+   "lo95": -0.00111209428506557,
+   "hi95": -0.0005018567697812917
+  },
+  {
+   "band": "full",
+   "measure": "bare activity",
+   "g": 0.75,
+   "levodopa": "matched",
+   "change": -0.00458140638837088,
+   "lo95": -0.0054277170676639164,
+   "hi95": -0.003759089935109298
+  },
+  {
+   "band": "high",
+   "measure": "above background",
+   "g": 0.75,
+   "levodopa": "strongest",
+   "change": -0.0001157084510760125,
+   "lo95": -0.0006219175805744449,
+   "hi95": 0.0004187973587017626
+  },
+  {
+   "band": "high",
+   "measure": "bare activity",
+   "g": 0.75,
+   "levodopa": "strongest",
+   "change": -0.00524739164403398,
+   "lo95": -0.00679849867643723,
+   "hi95": -0.0035490722628414586
+  },
+  {
+   "band": "full",
+   "measure": "above background",
+   "g": 0.75,
+   "levodopa": "strongest",
+   "change": -0.0015870179586694405,
+   "lo95": -0.001963492994409637,
+   "hi95": -0.001234265059513158
+  },
+  {
+   "band": "full",
+   "measure": "bare activity",
+   "g": 0.75,
+   "levodopa": "strongest",
+   "change": -0.007113278936979425,
+   "lo95": -0.00843556756309545,
+   "hi95": -0.005816156324832579
+  },
+  {
+   "band": "high",
+   "measure": "above background",
+   "g": 1.0,
+   "levodopa": "matched",
+   "change": -0.0001621286104007618,
+   "lo95": -0.0007212435480480554,
+   "hi95": 0.00038292617201382014
+  },
+  {
+   "band": "high",
+   "measure": "bare activity",
+   "g": 1.0,
+   "levodopa": "matched",
+   "change": -0.004724776160939047,
+   "lo95": -0.006224103118142872,
+   "hi95": -0.0031771741369190118
+  },
+  {
+   "band": "full",
+   "measure": "above background",
+   "g": 1.0,
+   "levodopa": "matched",
+   "change": -0.0014371651393785781,
+   "lo95": -0.0018793599517159018,
+   "hi95": -0.0010480577518159214
+  },
+  {
+   "band": "full",
+   "measure": "bare activity",
+   "g": 1.0,
+   "levodopa": "matched",
+   "change": -0.006190279751378309,
+   "lo95": -0.007240261151826954,
+   "hi95": -0.005154951136044224
+  },
+  {
+   "band": "high",
+   "measure": "above background",
+   "g": 1.0,
+   "levodopa": "strongest",
+   "change": -0.00024256462193610075,
+   "lo95": -0.0010794802890603957,
+   "hi95": 0.0005454531719909307
+  },
+  {
+   "band": "high",
+   "measure": "bare activity",
+   "g": 1.0,
+   "levodopa": "strongest",
+   "change": -0.007752297284299908,
+   "lo95": -0.009833148743632584,
+   "hi95": -0.005643461908638026
+  },
+  {
+   "band": "full",
+   "measure": "above background",
+   "g": 1.0,
+   "levodopa": "strongest",
+   "change": -0.0023039760063370027,
+   "lo95": -0.0029090916365018594,
+   "hi95": -0.0017444855052253844
+  },
+  {
+   "band": "full",
+   "measure": "bare activity",
+   "g": 1.0,
+   "levodopa": "strongest",
+   "change": -0.010074946168394003,
+   "lo95": -0.011613900627103574,
+   "hi95": -0.008578267860898846
+  }
+ ],
+ "code_sha256": "5b760ba63f67cf89501511079f51fff1f995703063227ee7803e587702162090",
+ "rules": {
+  "L1": "STN 13-35 Hz falls, one-sided paired t, p < 0.05",
+  "beyond_route": "95% interval of the M1 change entirely below the ceiling",
+  "no_sizeable_drop": "95% interval entirely above half of the ds004998 STN drop",
+  "otherwise": "undecided"
+ }
+}

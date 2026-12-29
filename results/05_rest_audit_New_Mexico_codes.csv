@@ -1,0 +1,7 @@
+code,n_files,median_per_file,median_first_onset_s,median_gap_to_next_s
+STATUS,75,1.0,0.0,56.1
+Novel Tone,75,30.0,300.0,1.2
+Target Tone,75,30.0,299.5,1.2
+Eyes Closed: Every 1000 ms,75,60.0,56.3,1.0
+Eyes Open: Every 1000 ms,75,60.0,133.1,1.0
+Standard Tone,75,137.0,295.1,1.2

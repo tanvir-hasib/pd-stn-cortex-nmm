@@ -1,0 +1,40 @@
+{
+  "connectome": {
+    "file": "data/hcp_strucMatrix_ctx.csv",
+    "labels": "data/hcp_strucLabels_ctx.csv",
+    "source": "ENIGMA Toolbox (HCP, DK-68)",
+    "normalisation": "mean row sum 1",
+    "length_factor": 1.5
+  },
+  "stn_gpe": {
+    "module": "nmm_v51 (pd-stn-circuit-sbi v5.1 equations)",
+    "fitted_off": {
+      "w_gs": 1.679,
+      "w_cs": 1.352,
+      "sig_bg": 0.541,
+      "k_d": 0.854,
+      "sig_slow": 0.305
+    },
+    "levodopa_wGS_factor": 0.76,
+    "levodopa_ci90": [
+      0.71,
+      0.82
+    ]
+  },
+  "cortex": {
+    "P_op": 1.97,
+    "sigma": 0.003,
+    "tau": 0.045
+  },
+  "priors_hint": {
+    "G": [
+      0.10000000149011612,
+      1.5
+    ],
+    "w_bc_max": 0.5,
+    "loop_gain": [
+      0.4,
+      1.4
+    ]
+  }
+}

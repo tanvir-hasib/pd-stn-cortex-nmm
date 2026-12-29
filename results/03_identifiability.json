@@ -1,0 +1,132 @@
+{
+  "J_parcellation": {
+    "n_parcels": 37,
+    "parcels": [
+      "bankssts-lh+entorhinal-lh+fusiform-lh+middletemporal-lh+parahippocampal-lh",
+      "caudalanteriorcingulate-lh",
+      "caudalmiddlefrontal-lh+parsopercularis-lh",
+      "cuneus-lh+lateraloccipital-lh+cuneus-rh",
+      "frontalpole-lh+frontalpole-rh",
+      "inferiorparietal-lh+supramarginal-lh",
+      "inferiortemporal-lh+insula-lh",
+      "isthmuscingulate-lh",
+      "lateralorbitofrontal-lh",
+      "lingual-lh+pericalcarine-lh+lingual-rh+pericalcarine-rh",
+      "medialorbitofrontal-lh+medialorbitofrontal-rh",
+      "paracentral-lh+paracentral-rh",
+      "parsorbitalis-lh+rostralmiddlefrontal-lh",
+      "parstriangularis-lh+temporalpole-lh",
+      "postcentral-lh+precentral-lh",
+      "posteriorcingulate-lh+posteriorcingulate-rh",
+      "precuneus-lh+superiorparietal-lh",
+      "rostralanteriorcingulate-lh",
+      "superiorfrontal-lh+superiorfrontal-rh",
+      "superiortemporal-lh",
+      "transversetemporal-lh",
+      "bankssts-rh",
+      "caudalanteriorcingulate-rh+caudalmiddlefrontal-rh",
+      "entorhinal-rh+fusiform-rh+middletemporal-rh+parahippocampal-rh",
+      "inferiorparietal-rh+supramarginal-rh",
+      "inferiortemporal-rh+insula-rh",
+      "isthmuscingulate-rh+precuneus-rh+superiorparietal-rh",
+      "lateraloccipital-rh",
+      "lateralorbitofrontal-rh",
+      "parsopercularis-rh",
+      "parsorbitalis-rh+parstriangularis-rh",
+      "postcentral-rh+precentral-rh",
+      "rostralanteriorcingulate-rh",
+      "rostralmiddlefrontal-rh",
+      "superiortemporal-rh",
+      "temporalpole-rh",
+      "transversetemporal-rh"
+    ],
+    "motor_parcels": [
+      "paracentral-lh+paracentral-rh",
+      "postcentral-lh+precentral-lh",
+      "postcentral-rh+precentral-rh"
+    ]
+  },
+  "K_sensitivity": {
+    "steps": {
+      "ei_gain": 0.1,
+      "loop_gain": 0.04,
+      "w_bc": 1.0,
+      "G": 0.1
+    },
+    "base": {
+      "ei_gain": 1.0,
+      "loop_gain": 0.92,
+      "w_bc": 3.0,
+      "G": 0.5
+    },
+    "reliability": {
+      "ei_gain": 0.7764508128166199,
+      "loop_gain": 0.2998235821723938,
+      "w_bc": 0.9258674383163452,
+      "G": 0.8338004946708679
+    },
+    "cosine": [
+      [
+        1.0,
+        -1.0,
+        -0.7848409623144648,
+        0.26922060042224527
+      ],
+      [
+        -1.0,
+        1.0,
+        1.0,
+        0.19935472207952543
+      ],
+      [
+        -0.7848409623144648,
+        1.0,
+        1.0,
+        0.19365772839777212
+      ],
+      [
+        0.26922060042224527,
+        0.19935472207952543,
+        0.19365772839777212,
+        1.0
+      ]
+    ],
+    "params": [
+      "ei_gain",
+      "loop_gain",
+      "w_bc",
+      "G"
+    ],
+    "cos_ei_vs_loop": 1.0,
+    "cos_ei_vs_wbc": 0.7848409623144648,
+    "status": "INCONCLUSIVE",
+    "passed": false
+  },
+  "L_classifier": {
+    "n": 5000,
+    "accuracy_all": [
+      0.9774,
+      0.0019595917942265445
+    ],
+    "accuracy_by_group": {
+      "relpow": [
+        0.9948,
+        0.002039607805437116
+      ],
+      "burst": [
+        0.9745999999999999,
+        0.005238320341483522
+      ],
+      "aec": [
+        0.8416,
+        0.01177454882362803
+      ],
+      "wpli": [
+        0.6784000000000001,
+        0.01793989966527124
+      ]
+    },
+    "chance": 0.5025999999999999,
+    "passed": true
+  }
+}

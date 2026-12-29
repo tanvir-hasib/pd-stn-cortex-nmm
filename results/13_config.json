@@ -1,0 +1,185 @@
+{
+ "U_REF_S": 88.73519897460938,
+ "B_REF": 68.7541167713886,
+ "seg": 120.0,
+ "P_op": 1.97,
+ "prior": [
+  [
+   "w_GS",
+   0.5,
+   7.0
+  ],
+  [
+   "w_CS",
+   0.0,
+   3.0
+  ],
+  [
+   "log10_sig",
+   -0.5,
+   0.7
+  ],
+  [
+   "k_d",
+   0.55,
+   1.4
+  ],
+  [
+   "sig_slow",
+   0.0,
+   0.8
+  ],
+  [
+   "motor_tau",
+   0.45,
+   1.0
+  ],
+  [
+   "route_g",
+   0.0,
+   1.0
+  ],
+  [
+   "w_tc",
+   0.25,
+   2.0
+  ],
+  [
+   "log10_aH",
+   -3.5,
+   0.5
+  ],
+  [
+   "snr_S",
+   -30.0,
+   20.0
+  ],
+  [
+   "chi_S",
+   0.5,
+   3.0
+  ],
+  [
+   "log10_flS",
+   -3.0,
+   0.3
+  ],
+  [
+   "f_H",
+   200.0,
+   420.0
+  ],
+  [
+   "lam_H",
+   0.0,
+   1.0
+  ],
+  [
+   "f_T",
+   3.0,
+   12.0
+  ],
+  [
+   "w_TS",
+   0.0,
+   2.0
+  ],
+  [
+   "bw_T",
+   0.3,
+   3.0
+  ],
+  [
+   "kappa_H",
+   0.0,
+   1.0
+  ],
+  [
+   "nu_H",
+   0.0,
+   40.0
+  ]
+ ],
+ "joint": {
+  "w_GS": [
+   "log",
+   0.9
+  ],
+  "sig_slow": [
+   "log",
+   0.9
+  ],
+  "log10_sig": [
+   "add",
+   0.3
+  ],
+  "w_CS": [
+   "log",
+   0.9
+  ],
+  "route_g": [
+   "log",
+   0.9
+  ],
+  "motor_tau": [
+   "log",
+   0.2
+  ],
+  "k_d": [
+   "log",
+   0.15
+  ],
+  "log10_aH": [
+   "add",
+   0.5
+  ],
+  "f_H": [
+   "add",
+   80.0
+  ],
+  "lam_H": [
+   "log",
+   0.9
+  ],
+  "chi_S": [
+   "add",
+   0.5
+  ]
+ },
+ "stats": [
+  "stn_ap_exp",
+  "stn_mid_slope",
+  "stn_floor_lvl",
+  "stn_theta_res",
+  "stn_lf_pk_f",
+  "stn_alpha_res",
+  "stn_beta_res",
+  "stn_beta_pk_f",
+  "stn_beta_pk_h",
+  "stn_burst_rate",
+  "stn_burst_dur",
+  "stn_env_cv",
+  "stn_sharp_lr",
+  "stn_rdsym",
+  "stn_pac_z",
+  "stn_pac_lnmvl",
+  "stn_pac_cos",
+  "stn_pac_sin",
+  "stn_pac_ltort",
+  "stn_hfo_excess",
+  "stn_hfo_ratio",
+  "stn_hfo_peak_f"
+ ],
+ "params": {
+  "w_cd1": 1.0,
+  "w_cd2": 1.0,
+  "w_d2g": 1.0,
+  "w_d1i": 1.0,
+  "w_si": 3.0,
+  "w_gi": 0.5,
+  "w_ct": 0.5,
+  "sig_new": 0.2,
+  "sig_d": 0.1,
+  "th_scale": 10.0
+ }
+}

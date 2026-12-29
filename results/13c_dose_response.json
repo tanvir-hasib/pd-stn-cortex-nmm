@@ -1,0 +1,171 @@
+{
+ "quick": false,
+ "deviation": 3,
+ "config_hash": "b651ebf9e4ef",
+ "S1": true,
+ "S2": true,
+ "observed_off": {
+  "median": 0.1930857683070293,
+  "lo": 0.0831025282006762,
+  "hi": 0.2427711077840448
+ },
+ "observed_change": {
+  "median": -0.06412532838105711,
+  "lo": -0.09622873407684863,
+  "hi": -0.009591370367617801
+ },
+ "model_off": 0.14145456811552054,
+ "sweep": [
+  {
+   "condition": "f=1.00",
+   "model_change": -0.0014918988662897918,
+   "rep_lo": -0.009599478300162724,
+   "rep_hi": 0.006746111068313546,
+   "share_of_observed": 0.023265360255535238,
+   "w_GS_below_0.5": 0.0
+  },
+  {
+   "condition": "f=0.87",
+   "model_change": -0.02792216728962265,
+   "rep_lo": -0.04077205998926956,
+   "rep_hi": -0.01442143075713485,
+   "share_of_observed": 0.4354311782030729,
+   "w_GS_below_0.5": 0.03785714285714286
+  },
+  {
+   "condition": "f=0.76",
+   "model_change": -0.052332103323038975,
+   "rep_lo": -0.06941105566338164,
+   "rep_hi": -0.037922901242829855,
+   "share_of_observed": 0.8160909993639596,
+   "w_GS_below_0.5": 0.07
+  },
+  {
+   "condition": "f=0.65",
+   "model_change": -0.07348991648553962,
+   "rep_lo": -0.10860716046721934,
+   "rep_hi": -0.05150969346659572,
+   "share_of_observed": 1.1460357138264394,
+   "w_GS_below_0.5": 0.11
+  },
+  {
+   "condition": "f=0.55",
+   "model_change": -0.086521971544823,
+   "rep_lo": -0.12910042125121685,
+   "rep_hi": -0.06128244893763273,
+   "share_of_observed": 1.3492636019058881,
+   "w_GS_below_0.5": 0.16142857142857142
+  },
+  {
+   "condition": "f=0.45",
+   "model_change": -0.09963840590981773,
+   "rep_lo": -0.13938001346205992,
+   "rep_hi": -0.07378269798624247,
+   "share_of_observed": 1.553807339866213,
+   "w_GS_below_0.5": 0.24642857142857144
+  },
+  {
+   "condition": "f=0.35",
+   "model_change": -0.10646171745999566,
+   "rep_lo": -0.1460044238181526,
+   "rep_hi": -0.07672353748201578,
+   "share_of_observed": 1.660213212903326,
+   "w_GS_below_0.5": 0.355
+  },
+  {
+   "condition": "f=0.30",
+   "model_change": -0.10650587622012996,
+   "rep_lo": -0.1518645021496394,
+   "rep_hi": -0.07260916383480373,
+   "share_of_observed": 1.6609018450124964,
+   "w_GS_below_0.5": 0.44
+  },
+  {
+   "condition": "joint estimate, 4 parameters",
+   "model_change": -0.03834824378162065,
+   "rep_lo": -0.06247624857790324,
+   "rep_hi": -0.02470472295686716,
+   "share_of_observed": 0.5980202324070886,
+   "w_GS_below_0.5": 0.03857142857142857
+  }
+ ],
+ "f_weak": 0.9601619144267522,
+ "matched_mc90": [
+  0.6534120508166209,
+  0.7199396307239989
+ ],
+ "other_statistics": [
+  {
+   "statistic": "stn_alpha_res",
+   "observed": 0.03750821940625321,
+   "obs_lo": -0.03680190346162329,
+   "obs_hi": 0.07215466293254819,
+   "model_at_match": 0.021399691059522642,
+   "inside": true
+  },
+  {
+   "statistic": "stn_theta_res",
+   "observed": 0.07579658325967975,
+   "obs_lo": 0.0193036623163335,
+   "obs_hi": 0.1947436989596801,
+   "model_at_match": 0.03325854038886029,
+   "inside": true
+  },
+  {
+   "statistic": "stn_beta_pk_f",
+   "observed": 0.0,
+   "obs_lo": -0.5,
+   "obs_hi": 1.0,
+   "model_at_match": 0.0,
+   "inside": true
+  },
+  {
+   "statistic": "stn_beta_pk_h",
+   "observed": -0.07146236686439611,
+   "obs_lo": -0.15865976903654944,
+   "obs_hi": 0.008951027669329203,
+   "model_at_match": -0.15590309679269881,
+   "inside": true
+  },
+  {
+   "statistic": "stn_burst_rate",
+   "observed": -0.008474576271186418,
+   "obs_lo": -0.06779661016949201,
+   "obs_hi": 0.05084745762711851,
+   "model_at_match": -0.01319824900947188,
+   "inside": true
+  },
+  {
+   "statistic": "stn_burst_dur",
+   "observed": -0.0007912087912088084,
+   "obs_lo": -0.004861147699332699,
+   "obs_hi": 0.001134656241855804,
+   "model_at_match": -0.004957366846705013,
+   "inside": false
+  },
+  {
+   "statistic": "stn_env_cv",
+   "observed": -0.019386382700828264,
+   "obs_lo": -0.06633557731536222,
+   "obs_hi": 0.03205933065053612,
+   "model_at_match": -0.051893200490172556,
+   "inside": true
+  },
+  {
+   "statistic": "stn_ap_exp",
+   "observed": -0.028627289109542042,
+   "obs_lo": -0.09424870051344658,
+   "obs_hi": 0.02791635894531097,
+   "model_at_match": 0.01769246878294052,
+   "inside": true
+  }
+ ],
+ "range": {
+  "usable": true,
+  "fitted": 0.8654624359717448,
+  "matched": 0.6986867278570545,
+  "strongest": 0.4759954171849391,
+  "strongest_is_grid_limit": false,
+  "parameter": "w_GS, ON/OFF"
+ }
+}

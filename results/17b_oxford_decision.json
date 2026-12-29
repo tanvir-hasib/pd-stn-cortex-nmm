@@ -1,0 +1,184 @@
+{
+ "deviation": 6,
+ "hemispheres": 11,
+ "bipolar": 5,
+ "patients": 7,
+ "patients_with_eeg": 6,
+ "assumed_in_17": 14,
+ "R1": false,
+ "stn": [
+  {
+   "group": "all patients (Q3a)",
+   "patients": 7,
+   "off": 0.21059861773840766,
+   "on": 0.17000794032130914,
+   "change": -0.04059067741709851,
+   "lo95": -0.12154921813558417,
+   "hi95": 0.04036786330138715,
+   "sd": 0.08753734432549416,
+   "share_lost": 0.19273952437578534,
+   "p_one_sided": 0.13292102677712456
+  },
+  {
+   "group": "with usable scalp EEG",
+   "patients": 6,
+   "off": 0.1932535644816762,
+   "on": 0.15913609125480696,
+   "change": -0.03411747322686924,
+   "lo95": -0.13280552172886234,
+   "hi95": 0.06457057527512386,
+   "sd": 0.0940391623366009,
+   "share_lost": 0.17654253011257737,
+   "p_one_sided": 0.20743966184825718
+  }
+ ],
+ "tests": {
+  "A": {
+   "false_pass": 0.02225,
+   "power_sandiego": 0.07085,
+   "power_newmexico": 0.0272,
+   "usable": false
+  },
+  "B": {
+   "false_pass": 0.0498,
+   "power_sandiego": 0.13,
+   "power_newmexico": 0.14315,
+   "usable": false
+  }
+ },
+ "R2": false,
+ "power": [
+  {
+   "dataset": "sandiego",
+   "scalp_level": 0.5,
+   "world": "model",
+   "A": 0.0443,
+   "B": 0.0541
+  },
+  {
+   "dataset": "sandiego",
+   "scalp_level": 0.5,
+   "world": "rival 1, equal",
+   "A": 0.01325,
+   "B": 0.01815
+  },
+  {
+   "dataset": "sandiego",
+   "scalp_level": 0.5,
+   "world": "rival 2, proportional",
+   "A": 0.02225,
+   "B": 0.02575
+  },
+  {
+   "dataset": "sandiego",
+   "scalp_level": 1.0,
+   "world": "model",
+   "A": 0.07085,
+   "B": 0.13
+  },
+  {
+   "dataset": "sandiego",
+   "scalp_level": 1.0,
+   "world": "rival 1, equal",
+   "A": 0.0221,
+   "B": 0.04505
+  },
+  {
+   "dataset": "sandiego",
+   "scalp_level": 1.0,
+   "world": "rival 2, proportional",
+   "A": 0.01655,
+   "B": 0.03105
+  },
+  {
+   "dataset": "sandiego",
+   "scalp_level": 2.0,
+   "world": "model",
+   "A": 0.0202,
+   "B": 0.14185
+  },
+  {
+   "dataset": "sandiego",
+   "scalp_level": 2.0,
+   "world": "rival 1, equal",
+   "A": 0.0024,
+   "B": 0.0498
+  },
+  {
+   "dataset": "sandiego",
+   "scalp_level": 2.0,
+   "world": "rival 2, proportional",
+   "A": 0.0,
+   "B": 0.0058
+  },
+  {
+   "dataset": "newmexico",
+   "scalp_level": 0.5,
+   "world": "model",
+   "A": 0.00835,
+   "B": 0.02545
+  },
+  {
+   "dataset": "newmexico",
+   "scalp_level": 0.5,
+   "world": "rival 1, equal",
+   "A": 0.0004,
+   "B": 0.00145
+  },
+  {
+   "dataset": "newmexico",
+   "scalp_level": 0.5,
+   "world": "rival 2, proportional",
+   "A": 0.00165,
+   "B": 0.00665
+  },
+  {
+   "dataset": "newmexico",
+   "scalp_level": 1.0,
+   "world": "model",
+   "A": 0.0272,
+   "B": 0.14315
+  },
+  {
+   "dataset": "newmexico",
+   "scalp_level": 1.0,
+   "world": "rival 1, equal",
+   "A": 0.0031,
+   "B": 0.0142
+  },
+  {
+   "dataset": "newmexico",
+   "scalp_level": 1.0,
+   "world": "rival 2, proportional",
+   "A": 0.00315,
+   "B": 0.01355
+  },
+  {
+   "dataset": "newmexico",
+   "scalp_level": 2.0,
+   "world": "model",
+   "A": 0.0101,
+   "B": 0.19595
+  },
+  {
+   "dataset": "newmexico",
+   "scalp_level": 2.0,
+   "world": "rival 1, equal",
+   "A": 0.001,
+   "B": 0.0221
+  },
+  {
+   "dataset": "newmexico",
+   "scalp_level": 2.0,
+   "world": "rival 2, proportional",
+   "A": 0.0002,
+   "B": 0.00065
+  }
+ ],
+ "interval_halfwidth": {
+  "sandiego": 0.10519037870370909,
+  "newmexico": 0.07276981395781715
+ },
+ "primary": null,
+ "decision": "OXFORD CARRIES NO CONFIRMATORY TEST: report its scalp change as an estimate with a 95% interval"
+}

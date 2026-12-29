@@ -1,0 +1,229 @@
+{
+  "smoke": false,
+  "durations_s": {
+    "nm": 46.0,
+    "iowa": 98.0,
+    "ucsd": 132.0
+  },
+  "n_train": 8192,
+  "n_test": 1024,
+  "priors": {
+    "ei_gain": [
+      0.6000000238418579,
+      1.399999976158142
+    ],
+    "G": [
+      0.10000000149011612,
+      1.5
+    ],
+    "P_offset": [
+      -0.4000000059604645,
+      0.20000000298023224
+    ],
+    "loop_gain": [
+      0.4000000059604645,
+      1.399999976158142
+    ],
+    "w_bc": [
+      0.0,
+      0.5
+    ],
+    "ap_amp": [
+      0.5,
+      5.0
+    ],
+    "ap_exp": [
+      0.5,
+      2.0
+    ],
+    "noise_frac": [
+      0.05000000074505806,
+      0.5
+    ],
+    "motor_tau": [
+      0.44999998807907104,
+      1.0
+    ]
+  },
+  "criteria": {
+    "r_min": 0.6,
+    "sbc_alpha": 0.005555555555555556,
+    "contraction_max": 0.1
+  },
+  "sets": {
+    "nm": {
+      "gate_a": false,
+      "recovery_pass": false,
+      "sbc_pass": false,
+      "unstable": true,
+      "r": {
+        "ei_gain": 0.6739833354949951,
+        "G": 0.5716829299926758,
+        "P_offset": 0.7093583345413208,
+        "loop_gain": 0.023256218060851097,
+        "w_bc": 0.06530369818210602,
+        "ap_amp": 0.9807331562042236,
+        "ap_exp": 0.9941226243972778,
+        "noise_frac": 0.9774147272109985,
+        "motor_tau": 0.7151053547859192
+      },
+      "contraction": {
+        "ei_gain": 0.672608494758606,
+        "G": 0.5483303070068359,
+        "P_offset": 0.6235892176628113,
+        "loop_gain": 0.35300856828689575,
+        "w_bc": 0.33629679679870605,
+        "ap_amp": 0.9718543887138367,
+        "ap_exp": 0.9921048879623413,
+        "noise_frac": 0.9646689295768738,
+        "motor_tau": 0.675990104675293
+      },
+      "sbc_ks_p": {
+        "ei_gain": 1.2001603153226422e-07,
+        "G": 3.750743430547313e-08,
+        "P_offset": 5.950337332616297e-05,
+        "loop_gain": 1.0056303443895793e-07,
+        "w_bc": 2.4161148599110236e-11,
+        "ap_amp": 2.8536950588415728e-05,
+        "ap_exp": 4.763414596702754e-05,
+        "noise_frac": 0.03136952364949208,
+        "motor_tau": 6.86772963963864e-10
+      },
+      "n_features": 113
+    },
+    "iowa": {
+      "gate_a": false,
+      "recovery_pass": true,
+      "sbc_pass": false,
+      "unstable": true,
+      "r": {
+        "ei_gain": 0.7415003180503845,
+        "G": 0.6527888774871826,
+        "P_offset": 0.7744166254997253,
+        "loop_gain": -0.0026639713905751705,
+        "w_bc": 0.10342948883771896,
+        "ap_amp": 0.9893176555633545,
+        "ap_exp": 0.996948778629303,
+        "noise_frac": 0.9886351823806763,
+        "motor_tau": 0.7548907995223999
+      },
+      "contraction": {
+        "ei_gain": 0.7426954507827759,
+        "G": 0.6104008555412292,
+        "P_offset": 0.6778941750526428,
+        "loop_gain": 0.35903847217559814,
+        "w_bc": 0.3385019898414612,
+        "ap_amp": 0.9804463386535645,
+        "ap_exp": 0.9954208135604858,
+        "noise_frac": 0.9807332754135132,
+        "motor_tau": 0.7353543043136597
+      },
+      "sbc_ks_p": {
+        "ei_gain": 2.878574645696597e-06,
+        "G": 3.921482691177159e-06,
+        "P_offset": 0.00014786889657758155,
+        "loop_gain": 1.911741860143094e-07,
+        "w_bc": 5.569758027929926e-11,
+        "ap_amp": 0.03757864374755904,
+        "ap_exp": 0.015382148857424689,
+        "noise_frac": 0.0006633615666158018,
+        "motor_tau": 2.544390639187249e-10
+      },
+      "n_features": 113
+    },
+    "ucsd": {
+      "gate_a": false,
+      "recovery_pass": false,
+      "sbc_pass": false,
+      "unstable": false,
+      "r": {
+        "ei_gain": 0.696563720703125,
+        "G": 0.390005499124527,
+        "P_offset": 0.7027758359909058,
+        "loop_gain": 0.034438420087099075,
+        "w_bc": 0.15382686257362366,
+        "ap_amp": 0.9770889282226562,
+        "ap_exp": 0.9887439012527466,
+        "noise_frac": 0.8477593660354614,
+        "motor_tau": 0.6949009895324707
+      },
+      "contraction": {
+        "ei_gain": 0.6571006178855896,
+        "G": 0.4398679733276367,
+        "P_offset": 0.5532795190811157,
+        "loop_gain": 0.34438788890838623,
+        "w_bc": 0.36277759075164795,
+        "ap_amp": 0.9595890045166016,
+        "ap_exp": 0.9820523262023926,
+        "noise_frac": 0.773643970489502,
+        "motor_tau": 0.6777025461196899
+      },
+      "sbc_ks_p": {
+        "ei_gain": 0.0009696336079720483,
+        "G": 1.69658273538325e-07,
+        "P_offset": 0.0020089691955015336,
+        "loop_gain": 1.0453089804847186e-07,
+        "w_bc": 2.2799157670631133e-11,
+        "ap_amp": 2.7202970912012764e-06,
+        "ap_exp": 0.00015195327768816998,
+        "noise_frac": 6.729711867878738e-05,
+        "motor_tau": 1.8393926102336984e-11
+      },
+      "n_features": 8
+    }
+  },
+  "prior_predictive": {
+    "nm": {
+      "frac_inside": 0.8141592920353983,
+      "outside": [
+        "relpow_alpha_0",
+        "relpow_alpha_2",
+        "relpow_alpha_4",
+        "relpow_alpha_8",
+        "relpow_alpha_10",
+        "relpow_alpha_12",
+        "relpow_alpha_13",
+        "relpow_alpha_17",
+        "relpow_alpha_19",
+        "relpow_alpha_23",
+        "relpow_alpha_28",
+        "relpow_alpha_29",
+        "relpow_alpha_30",
+        "relpow_alpha_32",
+        "relpow_alpha_33",
+        "relpow_alpha_34",
+        "relpow_alpha_35",
+        "relpow_beta_4",
+        "relpow_beta_17",
+        "relpow_beta_18",
+        "relpow_beta_32"
+      ]
+    },
+    "iowa": {
+      "frac_inside": 0.8584070796460177,
+      "outside": [
+        "relpow_alpha_1",
+        "relpow_alpha_2",
+        "relpow_alpha_4",
+        "relpow_alpha_8",
+        "relpow_alpha_10",
+        "relpow_alpha_12",
+        "relpow_alpha_13",
+        "relpow_alpha_17",
+        "relpow_alpha_19",
+        "relpow_alpha_28",
+        "relpow_alpha_29",
+        "relpow_alpha_30",
+        "relpow_alpha_32",
+        "relpow_alpha_33",
+        "relpow_alpha_34",
+        "relpow_alpha_35"
+      ]
+    },
+    "ucsd": {
+      "frac_inside": 1.0,
+      "outside": []
+    }
+  },
+  "P3": "INCONCLUSIVE"
+}

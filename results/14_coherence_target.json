@@ -1,0 +1,137 @@
+{
+ "C1": true,
+ "C2": true,
+ "C3": true,
+ "C4": true,
+ "phase_b_target": "value",
+ "delay_usable": true,
+ "n_surrogates": 1000,
+ "group": [
+  {
+   "measure": "|coherency|, selected sensor",
+   "med": "MedOff",
+   "n": 37,
+   "observed": 0.10577800124883652,
+   "chance": 0.06334003806114197,
+   "chance95": 0.06648965924978256,
+   "p": 0.000999000999000999
+  },
+  {
+   "measure": "|coherency|, selected sensor",
+   "med": "MedOn",
+   "n": 39,
+   "observed": 0.11558442562818527,
+   "chance": 0.06347259879112244,
+   "chance95": 0.06660564988851547,
+   "p": 0.000999000999000999
+  },
+  {
+   "measure": "|imaginary|, selected sensor",
+   "med": "MedOff",
+   "n": 37,
+   "observed": 0.06247686222195625,
+   "chance": 0.04002773389220238,
+   "chance95": 0.04253857955336571,
+   "p": 0.000999000999000999
+  },
+  {
+   "measure": "|imaginary|, selected sensor",
+   "med": "MedOn",
+   "n": 39,
+   "observed": 0.05903687700629234,
+   "chance": 0.04012761265039444,
+   "chance95": 0.04297792911529541,
+   "p": 0.000999000999000999
+  },
+  {
+   "measure": "|coherency|, sensor from the other session",
+   "med": "MedOff",
+   "n": 37,
+   "observed": 0.0922006145119667,
+   "chance": 0.058956414461135864,
+   "chance95": 0.06179652363061905,
+   "p": 0.000999000999000999
+  },
+  {
+   "measure": "|coherency|, sensor from the other session",
+   "med": "MedOn",
+   "n": 37,
+   "observed": 0.08818946033716202,
+   "chance": 0.05896783620119095,
+   "chance95": 0.06153480336070061,
+   "p": 0.000999000999000999
+  }
+ ],
+ "target": [
+  {
+   "estimate": "selected sensor",
+   "med": "MedOff",
+   "n": 37,
+   "excess_msc": 0.01249472051858902,
+   "lo": 0.005140194669365883,
+   "hi": 0.02294878661632538,
+   "as_coherence": 0.11177978582279097,
+   "as_coherence_lo": 0.071695150947368,
+   "as_coherence_hi": 0.15148856925961568
+  },
+  {
+   "estimate": "selected sensor",
+   "med": "MedOn",
+   "n": 39,
+   "excess_msc": 0.01154334843158722,
+   "lo": 0.004928626585751772,
+   "hi": 0.014958957512862796,
+   "as_coherence": 0.10743997594744341,
+   "as_coherence_lo": 0.07020417783687644,
+   "as_coherence_hi": 0.12230681711524831
+  },
+  {
+   "estimate": "sensor from the other session",
+   "med": "MedOff",
+   "n": 37,
+   "excess_msc": 0.006079510785639286,
+   "lo": 0.002760118804872036,
+   "hi": 0.014967371709644794,
+   "as_coherence": 0.0779712176744681,
+   "as_coherence_lo": 0.05253683284013261,
+   "as_coherence_hi": 0.12234121018546773
+  },
+  {
+   "estimate": "sensor from the other session",
+   "med": "MedOn",
+   "n": 37,
+   "excess_msc": 0.006424655672162771,
+   "lo": 0.0032207495532929897,
+   "hi": 0.013449180871248245,
+   "as_coherence": 0.08015394982259309,
+   "as_coherence_lo": 0.056751648022704944,
+   "as_coherence_hi": 0.11597060347884823
+  }
+ ],
+ "delay": [
+  {
+   "med": "MedOff",
+   "n": 36,
+   "median_delay": -20.593191689119003,
+   "lo": -28.564151685209247,
+   "hi": -3.8248803845493176,
+   "cortex_leads": 0.75,
+   "hemispheres_with_clear_sign": 10
+  },
+  {
+   "med": "MedOn",
+   "n": 38,
+   "median_delay": -10.842829707379796,
+   "lo": -20.184433204597013,
+   "hi": -5.161785204994195,
+   "cortex_leads": 0.8157894736842105,
+   "hemispheres_with_clear_sign": 7
+  }
+ ],
+ "n_above_chance": 38,
+ "n_hemispheres": 39,
+ "check": {
+  "same_sensor": 1.0,
+  "within_0_005": 1.0
+ }
+}

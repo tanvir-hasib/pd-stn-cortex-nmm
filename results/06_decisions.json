@@ -1,0 +1,11 @@
+{
+  "new_mexico_families_for_P1": [
+    "relpow",
+    "burst"
+  ],
+  "min_clean_s": {
+    "newmexico": 45.0,
+    "iowa": 60.0,
+    "sandiego": 60.0
+  }
+}

@@ -1,0 +1,243 @@
+{
+ "config_hash": "b651ebf9e4ef",
+ "constants": {
+  "n_eff": 3,
+  "chance_measured": 0.0634063184261322,
+  "chance_model": 0.06346426904201508,
+  "U_REF_M": 0.05108734965324402
+ },
+ "F1": true,
+ "F2a": true,
+ "F2b": "not constrained",
+ "feasible": false,
+ "best": {
+  "w_CS": 2.999394165426057,
+  "route_g": 0.6972663284493807,
+  "w_tc": 1.0923231031112253,
+  "motor_tau": 0.630331695078374,
+  "snr_M": -10.540134556368667,
+  "chi_M": 0.9500842656400106
+ },
+ "F1_table": [
+  {
+   "target": "excess_OFF",
+   "median": 0.012444703,
+   "lo": 0.004971405,
+   "hi": 0.02276095,
+   "best_model": 0.009549647569656372,
+   "emulator": 0.011842194730663518,
+   "inside": true,
+   "no_route": 0.007464447524398565,
+   "no_route_inside": true
+  },
+  {
+   "target": "xexcess_OFF",
+   "median": 0.006008127,
+   "lo": 0.0027870908,
+   "hi": 0.01596102,
+   "best_model": 0.00871354155242443,
+   "emulator": 0.011638167699004737,
+   "inside": true,
+   "no_route": 0.006642315536737442,
+   "no_route_inside": true
+  },
+  {
+   "target": "delay_OFF",
+   "median": -21.40391976901366,
+   "lo": -28.564151685209247,
+   "hi": -3.8248803845493176,
+   "best_model": -10.01555627921278,
+   "emulator": -12.079832531845906,
+   "inside": true,
+   "no_route": -7.884600909327309,
+   "no_route_inside": true
+  },
+  {
+   "target": "meg_beta_OFF",
+   "median": 0.0505660672568406,
+   "lo": 0.036356875913361855,
+   "hi": 0.10851790560713157,
+   "best_model": 0.05736047730818178,
+   "emulator": 0.05487532124369776,
+   "inside": true,
+   "no_route": 0.05277802451690908,
+   "no_route_inside": true
+  },
+  {
+   "target": "meg_ap_OFF",
+   "median": 0.9002172977492339,
+   "lo": 0.7609932517739366,
+   "hi": 1.0385212143266054,
+   "best_model": 0.9845105463172612,
+   "emulator": 0.9807390296640658,
+   "inside": true,
+   "no_route": 0.9492166677704483,
+   "no_route_inside": true
+  },
+  {
+   "target": "coh_OFF",
+   "median": 0.105778,
+   "lo": 0.09005215,
+   "hi": 0.14637196,
+   "best_model": 0.09136737883090973,
+   "emulator": 0.10190247256249399,
+   "inside": true,
+   "no_route": 0.09297820925712585,
+   "no_route_inside": true
+  },
+  {
+   "target": "icoh_OFF",
+   "median": 0.05967467,
+   "lo": 0.049102597,
+   "hi": 0.07906904,
+   "best_model": 0.05057595670223236,
+   "emulator": 0.05662282949076875,
+   "inside": true,
+   "no_route": 0.04576810076832771,
+   "no_route_inside": false
+  },
+  {
+   "target": "stn_beta_OFF",
+   "median": 0.1930857683070293,
+   "lo": 0.08902070038342405,
+   "hi": 0.2427711077840448,
+   "best_model": 0.15283772682539962,
+   "emulator": 0.13894345263939806,
+   "inside": true,
+   "no_route": 0.16923463420592802,
+   "no_route_inside": true
+  },
+  {
+   "target": "excess_ON",
+   "median": 0.011695253,
+   "lo": 0.005298540137500001,
+   "hi": 0.015619012,
+   "best_model": 0.008352886885404587,
+   "emulator": 0.009809748012196359,
+   "inside": true,
+   "no_route": 0.007734121289104223,
+   "no_route_inside": true
+  },
+  {
+   "target": "xexcess_ON",
+   "median": 0.006441222,
+   "lo": 0.00393110942375,
+   "hi": 0.01565466,
+   "best_model": 0.0075640506111085415,
+   "emulator": 0.009544610157523186,
+   "inside": true,
+   "no_route": 0.00679869344457984,
+   "no_route_inside": true
+  },
+  {
+   "target": "delay_ON",
+   "median": -11.109619342661771,
+   "lo": -20.37637073885497,
+   "hi": -5.161785204994195,
+   "best_model": -11.656139652009648,
+   "emulator": -11.154810340779482,
+   "inside": true,
+   "no_route": -7.236646612982627,
+   "no_route_inside": true
+  },
+  {
+   "target": "meg_beta_ON",
+   "median": 0.0750566519688782,
+   "lo": 0.0402767956823958,
+   "hi": 0.1032661650388862,
+   "best_model": 0.05666770081957652,
+   "emulator": 0.05435948201164045,
+   "inside": true,
+   "no_route": 0.05461729543700341,
+   "no_route_inside": true
+  },
+  {
+   "target": "meg_ap_ON",
+   "median": 0.9004925439913344,
+   "lo": 0.7275525114227339,
+   "hi": 1.0789795398120816,
+   "best_model": 0.9838718750588602,
+   "emulator": 0.9779196501620504,
+   "inside": true,
+   "no_route": 0.951794517337374,
+   "no_route_inside": true
+  },
+  {
+   "target": "coh_ON",
+   "median": 0.11558519,
+   "lo": 0.09172606,
+   "hi": 0.1295986,
+   "best_model": 0.0898941159248352,
+   "emulator": 0.09550993966575787,
+   "inside": false,
+   "no_route": 0.09258412569761276,
+   "no_route_inside": true
+  },
+  {
+   "target": "icoh_ON",
+   "median": 0.0603989,
+   "lo": 0.050421584,
+   "hi": 0.0782363,
+   "best_model": 0.04938638210296631,
+   "emulator": 0.05251516611782237,
+   "inside": false,
+   "no_route": 0.046037737280130386,
+   "no_route_inside": false
+  },
+  {
+   "target": "stn_beta_ON",
+   "median": 0.081687308083947,
+   "lo": 0.0498647181929636,
+   "hi": 0.1440534195839941,
+   "best_model": 0.08591646060610254,
+   "emulator": 0.0823606516818677,
+   "inside": true,
+   "no_route": 0.10592155102304915,
+   "no_route_inside": true
+  }
+ ],
+ "F2_table": [
+  {
+   "parameter": "w_CS",
+   "covered": 29,
+   "of": 29,
+   "R2": 0.5177070350967721,
+   "interval_vs_prior": 0.7706769161122095
+  },
+  {
+   "parameter": "route_g",
+   "covered": 28,
+   "of": 29,
+   "R2": 0.12593662014004858,
+   "interval_vs_prior": 0.9019673350117431
+  },
+  {
+   "parameter": "w_tc",
+   "covered": 26,
+   "of": 29,
+   "R2": -0.1011797482051342,
+   "interval_vs_prior": 0.9805256124830943
+  },
+  {
+   "parameter": "motor_tau",
+   "covered": 24,
+   "of": 29,
+   "R2": 0.09510119401551675,
+   "interval_vs_prior": 0.6712776833026385
+  },
+  {
+   "parameter": "snr_M",
+   "covered": 28,
+   "of": 29,
+   "R2": 0.46234147586457197,
+   "interval_vs_prior": 0.4632917543849668
+  },
+  {
+   "parameter": "chi_M",
+   "covered": 23,
+   "of": 29,
+   "R2": 0.9283984825604406,
+   "interval_vs_prior": 0.18906165877110875
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+  "oxford": {
+    "files": 60,
+    "hemispheres_off_on": 30,
+    "patients": 17,
+    "sensorimotor_eeg_both_sessions": {
+      "cz": 21,
+      "c3": 23,
+      "c4": 23,
+      "fcz": 2,
+      "cpz": 15,
+      "fz": 6
+    }
+  },
+  "ds004998": {
+    "patients": 20,
+    "patients_off_on": 20,
+    "rest_task_share": 0.1,
+    "median_headshape_points": 0.0,
+    "individual_T1": 0,
+    "median_duration_s": 799.5
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "label": "EXPLORATORY (Gate A failed; not confirmatory tests)",
+  "P1": {
+    "nm": {
+      "n_patients": 24,
+      "n_features": 113,
+      "gate_c": false,
+      "max_abs_d_pred": 0.009167228825390339,
+      "rho": 0.22484030873644292,
+      "p_one_sided": 0.0841915808419158,
+      "max_abs_d_obs": 0.5881674289703369,
+      "coverage_median": 0.20833333333333334
+    },
+    "ucsd": {
+      "n_patients": 13,
+      "n_features": 8,
+      "gate_c": false,
+      "max_abs_d_pred": 0.010168496519327164,
+      "rho": 0.1666666666666667,
+      "p_one_sided": 0.34166583341665835,
+      "max_abs_d_obs": 0.9033685922622681,
+      "coverage_median": 0.2692307692307693
+    }
+  },
+  "P2_sensitivity_truncated": {
+    "n_pairs": 37,
+    "d": -0.06956580475885579,
+    "d_ci90": [
+      -0.33997807529522167,
+      0.20084646577751014
+    ],
+    "p_tost": 0.08050593732295974,
+    "equivalent": false
+  },
+  "P4": [
+    {
+      "parameter": "ei_gain",
+      "role": "main",
+      "iowa_PD_minus_HC": -0.0016848204877242348,
+      "iowa_ci95_lo": -0.047855146629748165,
+      "iowa_ci95_hi": 0.0444855056542997,
+      "iowa_p": 0.9426027708263823,
+      "iowa_d": -0.015754286722001784,
+      "ucsd_PD_on_minus_HC": 0.020818591117858887,
+      "ucsd_p_welch": 0.2854322556085558,
+      "same_direction": false
+    },
+    {
+      "parameter": "G",
+      "role": "main",
+      "iowa_PD_minus_HC": -0.20087582641870386,
+      "iowa_ci95_lo": -0.3172474874992643,
+      "iowa_ci95_hi": -0.08450416533814344,
+      "iowa_p": 0.0008368410309916532,
+      "iowa_d": -0.9325244024387705,
+      "ucsd_PD_on_minus_HC": -0.08848029375076294,
+      "ucsd_p_welch": 0.29170318305828663,
+      "same_direction": true
+    },
+    {
+      "parameter": "P_offset",
+      "role": "secondary",
+      "iowa_PD_minus_HC": -0.11935358082995333,
+      "iowa_ci95_lo": -0.1889641512599244,
+      "iowa_ci95_hi": -0.049743010399982246,
+      "iowa_p": 0.0009041751856174073,
+      "iowa_d": -0.8187911959833631,
+      "ucsd_PD_on_minus_HC": -0.10643407702445984,
+      "ucsd_p_welch": 0.09734710620442256,
+      "same_direction": true
+    },
+    {
+      "parameter": "motor_tau",
+      "role": "secondary",
+      "iowa_PD_minus_HC": 0.07762428785531097,
+      "iowa_ci95_lo": 0.028638287088350305,
+      "iowa_ci95_hi": 0.12661028862227164,
+      "iowa_p": 0.0021011344896064697,
+      "iowa_d": 0.5474324879893806,
+      "ucsd_PD_on_minus_HC": -0.03944504261016846,
+      "ucsd_p_welch": 0.19613150736439558,
+      "same_direction": false
+    }
+  ],
+  "levodopa_factor": 0.76,
+  "n_draws": 32
+}

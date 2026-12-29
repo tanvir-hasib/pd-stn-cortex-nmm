@@ -1,0 +1,766 @@
+{
+ "deviation": 5,
+ "config_hash": "b651ebf9e4ef",
+ "n_patients": 14,
+ "measure": "beta_res: mean log10 power 13-35 Hz above the 2-45 Hz aperiodic fit (circuit paper); scalp: mean over C3, C4, Cz present, average reference of the channels common to both sessions; one value per patient and session (mean over hemispheres)",
+ "channel_sets": [
+  [
+   "C3",
+   "C4",
+   "CP3",
+   "CP4",
+   "Cz",
+   "F3",
+   "F4",
+   "Fz"
+  ],
+  [
+   "C3",
+   "C4",
+   "CP3",
+   "CP4",
+   "Cz",
+   "FCz",
+   "Fz",
+   "Oz"
+  ],
+  [
+   "C3",
+   "C4",
+   "CP3",
+   "CP4",
+   "Cz",
+   "FC3",
+   "FC4",
+   "Fz"
+  ],
+  [
+   "CP3",
+   "CP4",
+   "CPz",
+   "Cz"
+  ],
+  [
+   "C3",
+   "C4",
+   "F3",
+   "F4",
+   "P3",
+   "P4",
+   "Pz"
+  ],
+  [
+   "C3",
+   "C4",
+   "F3",
+   "F4",
+   "P3",
+   "P4",
+   "Pz"
+  ],
+  [
+   "C3",
+   "C4",
+   "CPz",
+   "Cz"
+  ],
+  [
+   "C3",
+   "C4",
+   "CP3",
+   "CP4",
+   "Cz",
+   "Pz"
+  ],
+  [
+   "C3",
+   "C4",
+   "CP4",
+   "CPz",
+   "Cz"
+  ],
+  [
+   "C3",
+   "C4",
+   "CP3",
+   "CP4",
+   "CPz",
+   "Cz"
+  ],
+  [
+   "C3",
+   "C4",
+   "CP3",
+   "CP4",
+   "CPz",
+   "Cz"
+  ],
+  [
+   "C3",
+   "C4",
+   "CP3",
+   "CP4",
+   "CPz",
+   "Cz"
+  ],
+  [
+   "C3",
+   "C4",
+   "CP3",
+   "CP4",
+   "CPz",
+   "Cz"
+  ],
+  [
+   "C3",
+   "C4",
+   "CP3",
+   "CP4",
+   "CPz",
+   "Cz"
+  ]
+ ],
+ "primary_test": "STN versus scalp beta: T1 and T2",
+ "primary_definition": "STN beta falls by more than scalp beta in log units (T1, one-sided paired t test over patients) AND loses a larger share of its OFF level (T2, difference of two ratios of group means, delta-method standard error, t with n - 1 df; needs scalp beta OFF above 0, one-sided p < 0.05). Both must reach p < 0.05.",
+ "alpha": 0.05,
+ "primary_power": 0.57145,
+ "primary_strength": "weak",
+ "secondary": {
+  "Q3a": "STN beta falls (one-sided paired t, p < 0.05)",
+  "Q3b": "scalp beta change inside the 90% interval, main prediction",
+  "Q3c": "coherence change inside its 90% interval and of the same sign; declared uninformative in advance"
+ },
+ "reading": {
+  "supported": "Q3a and the primary test pass",
+  "contradicted": "Q3a passes, the primary test does not, and scalp beta falls below the 90% interval of the main prediction",
+  "undecided": "anything else"
+ },
+ "already_known": "Oxford STN beta OFF/ON was analysed in the circuit paper; no Oxford EEG measure has been computed",
+ "main_prediction": "matched",
+ "route_strengths": [
+  0.0,
+  0.25,
+  0.5,
+  0.75,
+  1.0
+ ],
+ "predictions": {
+  "fitted": {
+   "factor": 0.8654624359717448,
+   "stn_beta_change": {
+    "median": -0.04053089949908527,
+    "lo90": -0.06900144728290478,
+    "hi90": -0.01672413665490201
+   },
+   "scalp_beta_change": {
+    "median": -0.0007910576120909551,
+    "lo90": -0.04093357960819482,
+    "hi90": 0.041820894079349885
+   },
+   "stn_share_lost": {
+    "median": 0.22443193857915844,
+    "lo90": 0.1067346037846603,
+    "hi90": 0.344241307718039
+   },
+   "scalp_share_lost": {
+    "median": 0.003748497277095253,
+    "lo90": -0.203881922774965,
+    "hi90": 0.1737626427491203
+   },
+   "coherence_change": {
+    "median": -0.0017236836941994628,
+    "lo90": -0.03265501019416917,
+    "hi90": 0.047319327200037446
+   }
+  },
+  "matched": {
+   "factor": 0.6986867278570545,
+   "stn_beta_change": {
+    "median": -0.08169721180975545,
+    "lo90": -0.1211769631517882,
+    "hi90": -0.047393693767088026
+   },
+   "scalp_beta_change": {
+    "median": -0.0005103312874388795,
+    "lo90": -0.0407525656672813,
+    "hi90": 0.04340855261425568
+   },
+   "stn_share_lost": {
+    "median": 0.4515972660917045,
+    "lo90": 0.3240567943253684,
+    "hi90": 0.5723990946635072
+   },
+   "scalp_share_lost": {
+    "median": 0.0022854941562966413,
+    "lo90": -0.20860837315769776,
+    "hi90": 0.1728504832642388
+   },
+   "coherence_change": {
+    "median": -0.002430820701162734,
+    "lo90": -0.0335374610663566,
+    "hi90": 0.04620654919613015
+   }
+  },
+  "strongest": {
+   "factor": 0.4759954171849391,
+   "stn_beta_change": {
+    "median": -0.12557641493216948,
+    "lo90": -0.18169489655151097,
+    "hi90": -0.07613014838733995
+   },
+   "scalp_beta_change": {
+    "median": -0.001036094085976138,
+    "lo90": -0.04069787902839864,
+    "hi90": 0.042656088547973106
+   },
+   "stn_share_lost": {
+    "median": 0.6923257796090198,
+    "lo90": 0.5593633002309407,
+    "hi90": 0.7977131397951055
+   },
+   "scalp_share_lost": {
+    "median": 0.004698635831195452,
+    "lo90": -0.20769627643578775,
+    "hi90": 0.17084626805757594
+   },
+   "coherence_change": {
+    "median": -0.0038721953381842507,
+    "lo90": -0.03447246471495193,
+    "hi90": 0.04563179629489617
+   }
+  }
+ },
+ "P1": true,
+ "P2": true,
+ "worst_false_pass": {
+  "T1 raw": 0.22335,
+  "T2 share": 0.58915,
+  "both": 0.0372
+ },
+ "power": [
+  {
+   "dataset": "sandiego",
+   "stn_effect": 1.0,
+   "scalp_level": 0.5,
+   "world": "model",
+   "T1 raw": 0.5781,
+   "T2 share": 0.3608,
+   "both": 0.34605
+  },
+  {
+   "dataset": "sandiego",
+   "stn_effect": 1.0,
+   "scalp_level": 0.5,
+   "world": "rival 1, equal",
+   "T1 raw": 0.035,
+   "T2 share": 0.0036,
+   "both": 0.00325
+  },
+  {
+   "dataset": "sandiego",
+   "stn_effect": 1.0,
+   "scalp_level": 0.5,
+   "world": "rival 2, proportional",
+   "T1 raw": 0.14465,
+   "T2 share": 0.0364,
+   "both": 0.03335
+  },
+  {
+   "dataset": "sandiego",
+   "stn_effect": 1.0,
+   "scalp_level": 1.0,
+   "world": "model",
+   "T1 raw": 0.5767,
+   "T2 share": 0.77625,
+   "both": 0.57145
+  },
+  {
+   "dataset": "sandiego",
+   "stn_effect": 1.0,
+   "scalp_level": 1.0,
+   "world": "rival 1, equal",
+   "T1 raw": 0.0371,
+   "T2 share": 0.10185,
+   "both": 0.03105
+  },
+  {
+   "dataset": "sandiego",
+   "stn_effect": 1.0,
+   "scalp_level": 1.0,
+   "world": "rival 2, proportional",
+   "T1 raw": 0.01425,
+   "T2 share": 0.0451,
+   "both": 0.01085
+  },
+  {
+   "dataset": "sandiego",
+   "stn_effect": 1.0,
+   "scalp_level": 2.0,
+   "world": "model",
+   "T1 raw": 0.583,
+   "T2 share": 0.9485,
+   "both": 0.5827
+  },
+  {
+   "dataset": "sandiego",
+   "stn_effect": 1.0,
+   "scalp_level": 2.0,
+   "world": "rival 1, equal",
+   "T1 raw": 0.03435,
+   "T2 share": 0.58915,
+   "both": 0.03435
+  },
+  {
+   "dataset": "sandiego",
+   "stn_effect": 1.0,
+   "scalp_level": 2.0,
+   "world": "rival 2, proportional",
+   "T1 raw": 0.0,
+   "T2 share": 0.0486,
+   "both": 0.0
+  },
+  {
+   "dataset": "sandiego",
+   "stn_effect": 0.75,
+   "scalp_level": 0.5,
+   "world": "model",
+   "T1 raw": 0.3784,
+   "T2 share": 0.2127,
+   "both": 0.20595
+  },
+  {
+   "dataset": "sandiego",
+   "stn_effect": 0.75,
+   "scalp_level": 0.5,
+   "world": "rival 1, equal",
+   "T1 raw": 0.0335,
+   "T2 share": 0.00665,
+   "both": 0.0061
+  },
+  {
+   "dataset": "sandiego",
+   "stn_effect": 0.75,
+   "scalp_level": 0.5,
+   "world": "rival 2, proportional",
+   "T1 raw": 0.10945,
+   "T2 share": 0.0338,
+   "both": 0.03265
+  },
+  {
+   "dataset": "sandiego",
+   "stn_effect": 0.75,
+   "scalp_level": 1.0,
+   "world": "model",
+   "T1 raw": 0.37045,
+   "T2 share": 0.5165,
+   "both": 0.3643
+  },
+  {
+   "dataset": "sandiego",
+   "stn_effect": 0.75,
+   "scalp_level": 1.0,
+   "world": "rival 1, equal",
+   "T1 raw": 0.03625,
+   "T2 share": 0.0788,
+   "both": 0.0325
+  },
+  {
+   "dataset": "sandiego",
+   "stn_effect": 0.75,
+   "scalp_level": 1.0,
+   "world": "rival 2, proportional",
+   "T1 raw": 0.0176,
+   "T2 share": 0.04175,
+   "both": 0.0151
+  },
+  {
+   "dataset": "sandiego",
+   "stn_effect": 0.75,
+   "scalp_level": 2.0,
+   "world": "model",
+   "T1 raw": 0.3718,
+   "T2 share": 0.73835,
+   "both": 0.3694
+  },
+  {
+   "dataset": "sandiego",
+   "stn_effect": 0.75,
+   "scalp_level": 2.0,
+   "world": "rival 1, equal",
+   "T1 raw": 0.0372,
+   "T2 share": 0.36615,
+   "both": 0.0372
+  },
+  {
+   "dataset": "sandiego",
+   "stn_effect": 0.75,
+   "scalp_level": 2.0,
+   "world": "rival 2, proportional",
+   "T1 raw": 5e-05,
+   "T2 share": 0.04205,
+   "both": 5e-05
+  },
+  {
+   "dataset": "sandiego",
+   "stn_effect": 0.5,
+   "scalp_level": 0.5,
+   "world": "model",
+   "T1 raw": 0.2021,
+   "T2 share": 0.1133,
+   "both": 0.10945
+  },
+  {
+   "dataset": "sandiego",
+   "stn_effect": 0.5,
+   "scalp_level": 0.5,
+   "world": "rival 1, equal",
+   "T1 raw": 0.03485,
+   "T2 share": 0.00995,
+   "both": 0.00935
+  },
+  {
+   "dataset": "sandiego",
+   "stn_effect": 0.5,
+   "scalp_level": 0.5,
+   "world": "rival 2, proportional",
+   "T1 raw": 0.0775,
+   "T2 share": 0.0301,
+   "both": 0.02865
+  },
+  {
+   "dataset": "sandiego",
+   "stn_effect": 0.5,
+   "scalp_level": 1.0,
+   "world": "model",
+   "T1 raw": 0.2035,
+   "T2 share": 0.2678,
+   "both": 0.19635
+  },
+  {
+   "dataset": "sandiego",
+   "stn_effect": 0.5,
+   "scalp_level": 1.0,
+   "world": "rival 1, equal",
+   "T1 raw": 0.03665,
+   "T2 share": 0.0632,
+   "both": 0.03425
+  },
+  {
+   "dataset": "sandiego",
+   "stn_effect": 0.5,
+   "scalp_level": 1.0,
+   "world": "rival 2, proportional",
+   "T1 raw": 0.023,
+   "T2 share": 0.04125,
+   "both": 0.0207
+  },
+  {
+   "dataset": "sandiego",
+   "stn_effect": 0.5,
+   "scalp_level": 2.0,
+   "world": "model",
+   "T1 raw": 0.2012,
+   "T2 share": 0.40045,
+   "both": 0.19225
+  },
+  {
+   "dataset": "sandiego",
+   "stn_effect": 0.5,
+   "scalp_level": 2.0,
+   "world": "rival 1, equal",
+   "T1 raw": 0.03515,
+   "T2 share": 0.18925,
+   "both": 0.0348
+  },
+  {
+   "dataset": "sandiego",
+   "stn_effect": 0.5,
+   "scalp_level": 2.0,
+   "world": "rival 2, proportional",
+   "T1 raw": 0.001,
+   "T2 share": 0.0409,
+   "both": 0.001
+  },
+  {
+   "dataset": "newmexico",
+   "stn_effect": 1.0,
+   "scalp_level": 0.5,
+   "world": "model",
+   "T1 raw": 0.6858,
+   "T2 share": 0.3641,
+   "both": 0.35425
+  },
+  {
+   "dataset": "newmexico",
+   "stn_effect": 1.0,
+   "scalp_level": 0.5,
+   "world": "rival 1, equal",
+   "T1 raw": 0.02805,
+   "T2 share": 0.0003,
+   "both": 0.0003
+  },
+  {
+   "dataset": "newmexico",
+   "stn_effect": 1.0,
+   "scalp_level": 0.5,
+   "world": "rival 2, proportional",
+   "T1 raw": 0.22335,
+   "T2 share": 0.02975,
+   "both": 0.02715
+  },
+  {
+   "dataset": "newmexico",
+   "stn_effect": 1.0,
+   "scalp_level": 1.0,
+   "world": "model",
+   "T1 raw": 0.6874,
+   "T2 share": 0.7952,
+   "both": 0.6675
+  },
+  {
+   "dataset": "newmexico",
+   "stn_effect": 1.0,
+   "scalp_level": 1.0,
+   "world": "rival 1, equal",
+   "T1 raw": 0.0292,
+   "T2 share": 0.04025,
+   "both": 0.01525
+  },
+  {
+   "dataset": "newmexico",
+   "stn_effect": 1.0,
+   "scalp_level": 1.0,
+   "world": "rival 2, proportional",
+   "T1 raw": 0.03,
+   "T2 share": 0.04195,
+   "both": 0.01595
+  },
+  {
+   "dataset": "newmexico",
+   "stn_effect": 1.0,
+   "scalp_level": 2.0,
+   "world": "model",
+   "T1 raw": 0.6876,
+   "T2 share": 0.95015,
+   "both": 0.6875
+  },
+  {
+   "dataset": "newmexico",
+   "stn_effect": 1.0,
+   "scalp_level": 2.0,
+   "world": "rival 1, equal",
+   "T1 raw": 0.02825,
+   "T2 share": 0.45405,
+   "both": 0.02825
+  },
+  {
+   "dataset": "newmexico",
+   "stn_effect": 1.0,
+   "scalp_level": 2.0,
+   "world": "rival 2, proportional",
+   "T1 raw": 5e-05,
+   "T2 share": 0.04525,
+   "both": 5e-05
+  },
+  {
+   "dataset": "newmexico",
+   "stn_effect": 0.75,
+   "scalp_level": 0.5,
+   "world": "model",
+   "T1 raw": 0.43965,
+   "T2 share": 0.19955,
+   "both": 0.1931
+  },
+  {
+   "dataset": "newmexico",
+   "stn_effect": 0.75,
+   "scalp_level": 0.5,
+   "world": "rival 1, equal",
+   "T1 raw": 0.0262,
+   "T2 share": 0.0007,
+   "both": 0.00065
+  },
+  {
+   "dataset": "newmexico",
+   "stn_effect": 0.75,
+   "scalp_level": 0.5,
+   "world": "rival 2, proportional",
+   "T1 raw": 0.15155,
+   "T2 share": 0.0231,
+   "both": 0.0222
+  },
+  {
+   "dataset": "newmexico",
+   "stn_effect": 0.75,
+   "scalp_level": 1.0,
+   "world": "model",
+   "T1 raw": 0.4403,
+   "T2 share": 0.52735,
+   "both": 0.4197
+  },
+  {
+   "dataset": "newmexico",
+   "stn_effect": 0.75,
+   "scalp_level": 1.0,
+   "world": "rival 1, equal",
+   "T1 raw": 0.0295,
+   "T2 share": 0.0358,
+   "both": 0.0171
+  },
+  {
+   "dataset": "newmexico",
+   "stn_effect": 0.75,
+   "scalp_level": 1.0,
+   "world": "rival 2, proportional",
+   "T1 raw": 0.03025,
+   "T2 share": 0.0369,
+   "both": 0.0177
+  },
+  {
+   "dataset": "newmexico",
+   "stn_effect": 0.75,
+   "scalp_level": 2.0,
+   "world": "model",
+   "T1 raw": 0.4436,
+   "T2 share": 0.74835,
+   "both": 0.44175
+  },
+  {
+   "dataset": "newmexico",
+   "stn_effect": 0.75,
+   "scalp_level": 2.0,
+   "world": "rival 1, equal",
+   "T1 raw": 0.0316,
+   "T2 share": 0.2814,
+   "both": 0.03155
+  },
+  {
+   "dataset": "newmexico",
+   "stn_effect": 0.75,
+   "scalp_level": 2.0,
+   "world": "rival 2, proportional",
+   "T1 raw": 0.0003,
+   "T2 share": 0.04075,
+   "both": 0.0003
+  },
+  {
+   "dataset": "newmexico",
+   "stn_effect": 0.5,
+   "scalp_level": 0.5,
+   "world": "model",
+   "T1 raw": 0.2286,
+   "T2 share": 0.09055,
+   "both": 0.08655
+  },
+  {
+   "dataset": "newmexico",
+   "stn_effect": 0.5,
+   "scalp_level": 0.5,
+   "world": "rival 1, equal",
+   "T1 raw": 0.02715,
+   "T2 share": 0.0027,
+   "both": 0.0026
+  },
+  {
+   "dataset": "newmexico",
+   "stn_effect": 0.5,
+   "scalp_level": 0.5,
+   "world": "rival 2, proportional",
+   "T1 raw": 0.0892,
+   "T2 share": 0.0189,
+   "both": 0.01775
+  },
+  {
+   "dataset": "newmexico",
+   "stn_effect": 0.5,
+   "scalp_level": 1.0,
+   "world": "model",
+   "T1 raw": 0.22215,
+   "T2 share": 0.2635,
+   "both": 0.205
+  },
+  {
+   "dataset": "newmexico",
+   "stn_effect": 0.5,
+   "scalp_level": 1.0,
+   "world": "rival 1, equal",
+   "T1 raw": 0.0297,
+   "T2 share": 0.0339,
+   "both": 0.02205
+  },
+  {
+   "dataset": "newmexico",
+   "stn_effect": 0.5,
+   "scalp_level": 1.0,
+   "world": "rival 2, proportional",
+   "T1 raw": 0.03005,
+   "T2 share": 0.0348,
+   "both": 0.02245
+  },
+  {
+   "dataset": "newmexico",
+   "stn_effect": 0.5,
+   "scalp_level": 2.0,
+   "world": "model",
+   "T1 raw": 0.2202,
+   "T2 share": 0.402,
+   "both": 0.2143
+  },
+  {
+   "dataset": "newmexico",
+   "stn_effect": 0.5,
+   "scalp_level": 2.0,
+   "world": "rival 1, equal",
+   "T1 raw": 0.0284,
+   "T2 share": 0.15195,
+   "both": 0.02835
+  },
+  {
+   "dataset": "newmexico",
+   "stn_effect": 0.5,
+   "scalp_level": 2.0,
+   "world": "rival 2, proportional",
+   "T1 raw": 0.00165,
+   "T2 share": 0.03785,
+   "both": 0.00165
+  }
+ ],
+ "q3b_inside_interval": {
+  "sandiego, model": 0.8668,
+  "sandiego, rival 1, equal": 0.11205,
+  "sandiego, rival 2, proportional": 0.0344,
+  "newmexico, model": 0.9387,
+  "newmexico, rival 1, equal": 0.07085,
+  "newmexico, rival 2, proportional": 0.07355
+ },
+ "scalp_reference": [
+  {
+   "dataset": "sandiego",
+   "patients": 13,
+   "median_seconds": 120.0,
+   "off_mean": 0.24504505304515706,
+   "p_off_above_0": 4.578672964464597e-07,
+   "change_mean": 0.06174234765033679,
+   "change_sd": 0.10251611995205724,
+   "off_on_correlation": 0.5299070313596633,
+   "electrodes_replaced": "CP3 CP4 CPz FC3 FC4 FCz"
+  },
+  {
+   "dataset": "newmexico",
+   "patients": 24,
+   "median_seconds": 56.0,
+   "off_mean": 0.199789636665743,
+   "p_off_above_0": 4.817642370740407e-10,
+   "change_mean": 0.018366217674026967,
+   "change_sd": 0.08016019708812386,
+   "off_on_correlation": 0.7027069037143499,
+   "electrodes_replaced": "CPz"
+  }
+ ],
+ "code_sha256": {
+  "ox_scalp.py": "f0fb041a3c127f7eb4f465d93a943b9c5994d4b10de2729bdb2589b4836e900a",
+  "circuit_obs.py": "b233f47081fe256702b67b3d471b63605656b8e5b590193f27925cbcdbcdf51b",
+  "phase_a.py": "b0c6cee8662ddc738a15304754f6ab8cb97798297959bc2920a514f558a4dc21",
+  "bgtc_net.py": "9bda2529206321a7d09aca26bd2e3be26e8c8c22d21b24e248d15f1a3de0b172"
+ }
+}

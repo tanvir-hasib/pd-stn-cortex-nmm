@@ -1,0 +1,126 @@
+{
+  "A_single_node": {
+    "P_hopf": 1.8700000047683716,
+    "P_op": 1.97,
+    "peak_hz": 8.75,
+    "passed": true
+  },
+  "B_stn_gpe": {
+    "onset_loop_gain": 0.8500000238418579,
+    "pd_freq_hz": 23.333333333333332,
+    "pd_ptp": 5.208787441253662,
+    "healthy_ptp": 0.0,
+    "passed": true
+  },
+  "C_bg_to_cortex": {
+    "sweep": [
+      {
+        "w_bc": 0.0,
+        "motor": 1.0623533725738525,
+        "nonmotor": 1.0028164386749268,
+        "pd_peak_hz": 8.625
+      },
+      {
+        "w_bc": 1.0,
+        "motor": 1.302412986755371,
+        "nonmotor": 0.9758069515228271,
+        "pd_peak_hz": 8.75
+      },
+      {
+        "w_bc": 3.0,
+        "motor": 2.751044988632202,
+        "nonmotor": 0.9971020817756653,
+        "pd_peak_hz": 8.625
+      },
+      {
+        "w_bc": 6.0,
+        "motor": 9.696211814880371,
+        "nonmotor": 0.9119361042976379,
+        "pd_peak_hz": 23.25
+      },
+      {
+        "w_bc": 10.0,
+        "motor": 22.60909652709961,
+        "nonmotor": 0.9871929287910461,
+        "pd_peak_hz": 23.25
+      }
+    ],
+    "monotonic": true,
+    "specific": true,
+    "reaches_5x": true,
+    "w_bc_alpha_lost_from": 6.0,
+    "passed": true
+  },
+  "D_timestep": {
+    "method": "heun",
+    "freq_diff_hz": 0.0,
+    "amp_rel_diff": 0.004556291279685515,
+    "table": {
+      "heun_0.0002": [
+        23.25,
+        5.208787441253662
+      ],
+      "heun_0.0001": [
+        23.25,
+        5.23262882232666
+      ],
+      "heun_5e-05": [
+        23.25,
+        5.239765167236328
+      ],
+      "euler_0.0002": [
+        23.0,
+        7.942956447601318
+      ],
+      "euler_0.0001": [
+        23.25,
+        6.704563617706299
+      ],
+      "euler_5e-05": [
+        23.25,
+        6.006107807159424
+      ]
+    },
+    "passed": true
+  },
+  "E_backends": {
+    "max_diff": 8.791685104370117e-07,
+    "passed": true
+  },
+  "F_speed": {
+    "dt": 0.0002,
+    "bench": [
+      {
+        "B": 16,
+        "sec_per_batch_simsec": 16.26189640001394,
+        "sec_per_simsec": 1.0163685250008712,
+        "finite": true
+      },
+      {
+        "B": 64,
+        "sec_per_batch_simsec": 16.204848499997752,
+        "sec_per_simsec": 0.25320075781246487,
+        "finite": true
+      },
+      {
+        "B": 256,
+        "sec_per_batch_simsec": 16.10412620002171,
+        "sec_per_simsec": 0.0629067429688348,
+        "finite": true
+      },
+      {
+        "B": 1024,
+        "sec_per_batch_simsec": 16.189168000011705,
+        "sec_per_simsec": 0.01580973437501143,
+        "finite": true
+      }
+    ],
+    "best_batch": 1024,
+    "budget": {
+      "n_sims": 100000,
+      "T_sim": 60.0,
+      "hours": 27.22787586807524,
+      "days": 1.1344948278364684
+    }
+  }
+}

@@ -1,0 +1,380 @@
+{
+  "G_montages": {
+    "n_channels": {
+      "Iowa": 63,
+      "New Mexico": 63,
+      "San Diego": 32
+    },
+    "passed": true
+  },
+  "H_resolution": {
+    "per_site": {
+      "Iowa": {
+        "psf_peak_err_median_cm": 0.0,
+        "psf_sd_ext_median_cm": 4.180006361968153,
+        "ctf_peak_err_median_cm": 2.3325779091859005,
+        "ctf_sd_ext_median_cm": 4.0051467216605445,
+        "median_max_leak": 0.9157277678317453,
+        "mislocalized": [
+          "bankssts-lh",
+          "caudalmiddlefrontal-lh",
+          "entorhinal-lh",
+          "fusiform-lh",
+          "inferiortemporal-lh",
+          "isthmuscingulate-lh",
+          "lateralorbitofrontal-lh",
+          "lingual-lh",
+          "middletemporal-lh",
+          "parsopercularis-lh",
+          "parsorbitalis-lh",
+          "parstriangularis-lh",
+          "pericalcarine-lh",
+          "postcentral-lh",
+          "precentral-lh",
+          "rostralmiddlefrontal-lh",
+          "superiorfrontal-lh",
+          "superiortemporal-lh",
+          "supramarginal-lh",
+          "transversetemporal-lh",
+          "bankssts-rh",
+          "caudalmiddlefrontal-rh",
+          "cuneus-rh",
+          "entorhinal-rh",
+          "fusiform-rh",
+          "inferiortemporal-rh",
+          "lateralorbitofrontal-rh",
+          "lingual-rh",
+          "middletemporal-rh",
+          "parsorbitalis-rh",
+          "parstriangularis-rh",
+          "pericalcarine-rh",
+          "postcentral-rh",
+          "precentral-rh",
+          "rostralmiddlefrontal-rh",
+          "superiorfrontal-rh",
+          "superiortemporal-rh",
+          "supramarginal-rh",
+          "transversetemporal-rh"
+        ],
+        "mislocalized_if_aligned": [
+          "fusiform-lh",
+          "lateralorbitofrontal-lh",
+          "fusiform-rh",
+          "lateralorbitofrontal-rh",
+          "parsorbitalis-rh",
+          "superiorparietal-rh"
+        ],
+        "pairs_above_thr": 62,
+        "n_separable_regions": 43,
+        "n_regions_without_sources": 0
+      },
+      "New Mexico": {
+        "psf_peak_err_median_cm": 0.0,
+        "psf_sd_ext_median_cm": 4.180893145964015,
+        "ctf_peak_err_median_cm": 2.3413411427842203,
+        "ctf_sd_ext_median_cm": 4.00326640859371,
+        "median_max_leak": 0.9124306699615105,
+        "mislocalized": [
+          "bankssts-lh",
+          "caudalmiddlefrontal-lh",
+          "entorhinal-lh",
+          "fusiform-lh",
+          "inferiortemporal-lh",
+          "isthmuscingulate-lh",
+          "lateralorbitofrontal-lh",
+          "lingual-lh",
+          "middletemporal-lh",
+          "parsopercularis-lh",
+          "parsorbitalis-lh",
+          "parstriangularis-lh",
+          "pericalcarine-lh",
+          "postcentral-lh",
+          "precentral-lh",
+          "rostralmiddlefrontal-lh",
+          "superiorfrontal-lh",
+          "superiortemporal-lh",
+          "supramarginal-lh",
+          "transversetemporal-lh",
+          "bankssts-rh",
+          "caudalmiddlefrontal-rh",
+          "cuneus-rh",
+          "entorhinal-rh",
+          "fusiform-rh",
+          "inferiortemporal-rh",
+          "lateralorbitofrontal-rh",
+          "lingual-rh",
+          "middletemporal-rh",
+          "parsorbitalis-rh",
+          "parstriangularis-rh",
+          "pericalcarine-rh",
+          "postcentral-rh",
+          "precentral-rh",
+          "rostralmiddlefrontal-rh",
+          "superiorfrontal-rh",
+          "superiortemporal-rh",
+          "supramarginal-rh",
+          "transversetemporal-rh"
+        ],
+        "mislocalized_if_aligned": [
+          "fusiform-lh",
+          "lateralorbitofrontal-lh",
+          "fusiform-rh",
+          "lateralorbitofrontal-rh",
+          "parsorbitalis-rh",
+          "superiorparietal-rh"
+        ],
+        "pairs_above_thr": 64,
+        "n_separable_regions": 43,
+        "n_regions_without_sources": 0
+      },
+      "San Diego": {
+        "psf_peak_err_median_cm": 0.0,
+        "psf_sd_ext_median_cm": 4.563673520905065,
+        "ctf_peak_err_median_cm": 2.740011706631921,
+        "ctf_sd_ext_median_cm": 4.368804943675311,
+        "median_max_leak": 0.9168782008833944,
+        "mislocalized": [
+          "bankssts-lh",
+          "caudalmiddlefrontal-lh",
+          "cuneus-lh",
+          "entorhinal-lh",
+          "fusiform-lh",
+          "inferiorparietal-lh",
+          "inferiortemporal-lh",
+          "isthmuscingulate-lh",
+          "lateralorbitofrontal-lh",
+          "lingual-lh",
+          "middletemporal-lh",
+          "parsopercularis-lh",
+          "parsorbitalis-lh",
+          "parstriangularis-lh",
+          "pericalcarine-lh",
+          "postcentral-lh",
+          "precentral-lh",
+          "rostralmiddlefrontal-lh",
+          "superiorfrontal-lh",
+          "superiortemporal-lh",
+          "supramarginal-lh",
+          "transversetemporal-lh",
+          "bankssts-rh",
+          "caudalmiddlefrontal-rh",
+          "cuneus-rh",
+          "entorhinal-rh",
+          "fusiform-rh",
+          "inferiortemporal-rh",
+          "lateralorbitofrontal-rh",
+          "lingual-rh",
+          "middletemporal-rh",
+          "parsorbitalis-rh",
+          "parstriangularis-rh",
+          "pericalcarine-rh",
+          "postcentral-rh",
+          "precentral-rh",
+          "rostralmiddlefrontal-rh",
+          "superiorfrontal-rh",
+          "superiortemporal-rh",
+          "supramarginal-rh",
+          "transversetemporal-rh"
+        ],
+        "mislocalized_if_aligned": [
+          "entorhinal-lh",
+          "fusiform-lh",
+          "lateralorbitofrontal-lh",
+          "middletemporal-lh",
+          "parsorbitalis-lh",
+          "rostralmiddlefrontal-lh",
+          "entorhinal-rh",
+          "fusiform-rh",
+          "inferiortemporal-rh",
+          "lateralorbitofrontal-rh",
+          "lingual-rh",
+          "middletemporal-rh",
+          "parsorbitalis-rh",
+          "precentral-rh",
+          "superiorparietal-rh"
+        ],
+        "pairs_above_thr": 75,
+        "n_separable_regions": 40,
+        "n_regions_without_sources": 0
+      }
+    },
+    "leak_threshold": 0.5,
+    "n_separable_common": 40,
+    "merged_groups_coarsest": {
+      "site": "San Diego",
+      "groups": [
+        [
+          "bankssts-lh",
+          "transversetemporal-lh"
+        ],
+        [
+          "caudalanteriorcingulate-lh",
+          "insula-lh"
+        ],
+        [
+          "caudalmiddlefrontal-lh",
+          "parsopercularis-lh"
+        ],
+        [
+          "cuneus-lh",
+          "lateraloccipital-lh",
+          "cuneus-rh"
+        ],
+        [
+          "frontalpole-lh",
+          "frontalpole-rh",
+          "rostralanteriorcingulate-rh"
+        ],
+        [
+          "fusiform-lh",
+          "parahippocampal-lh"
+        ],
+        [
+          "inferiorparietal-lh",
+          "lingual-lh"
+        ],
+        [
+          "inferiortemporal-lh",
+          "middletemporal-lh",
+          "superiortemporal-lh"
+        ],
+        [
+          "isthmuscingulate-lh",
+          "precuneus-lh",
+          "superiorparietal-lh"
+        ],
+        [
+          "medialorbitofrontal-lh",
+          "medialorbitofrontal-rh"
+        ],
+        [
+          "paracentral-lh",
+          "paracentral-rh"
+        ],
+        [
+          "parstriangularis-lh",
+          "temporalpole-lh"
+        ],
+        [
+          "posteriorcingulate-lh",
+          "posteriorcingulate-rh"
+        ],
+        [
+          "precentral-lh",
+          "supramarginal-lh"
+        ],
+        [
+          "bankssts-rh",
+          "superiortemporal-rh"
+        ],
+        [
+          "caudalanteriorcingulate-rh",
+          "insula-rh"
+        ],
+        [
+          "caudalmiddlefrontal-rh",
+          "parsopercularis-rh"
+        ],
+        [
+          "inferiorparietal-rh",
+          "lingual-rh"
+        ],
+        [
+          "inferiortemporal-rh",
+          "parahippocampal-rh"
+        ],
+        [
+          "isthmuscingulate-rh",
+          "precuneus-rh",
+          "superiorparietal-rh"
+        ],
+        [
+          "middletemporal-rh",
+          "temporalpole-rh",
+          "transversetemporal-rh"
+        ],
+        [
+          "parstriangularis-rh",
+          "rostralmiddlefrontal-rh"
+        ]
+      ]
+    }
+  },
+  "I_scalp_visibility": {
+    "per_site": {
+      "Iowa | physical": {
+        "site": "Iowa",
+        "mapping": "physical",
+        "true_motor": 5.209932327270508,
+        "motor_share_of_C3C4_variance": 0.318541556596756,
+        "sensor_motor": 1.3226735505375744,
+        "sensor_occipital": 1.0154626337269896,
+        "source_motor": 1.0033060154269455,
+        "source_occipital": 1.0758432976165908,
+        "passed": false
+      },
+      "New Mexico | physical": {
+        "site": "New Mexico",
+        "mapping": "physical",
+        "true_motor": 5.209932327270508,
+        "motor_share_of_C3C4_variance": 0.318541556596756,
+        "sensor_motor": 1.3498378995856888,
+        "sensor_occipital": 1.0043884297260361,
+        "source_motor": 1.0017022427791595,
+        "source_occipital": 1.047637763852067,
+        "passed": false
+      },
+      "San Diego | physical": {
+        "site": "San Diego",
+        "mapping": "physical",
+        "true_motor": 5.209932327270508,
+        "motor_share_of_C3C4_variance": 0.318541556596756,
+        "sensor_motor": 1.3478720090654408,
+        "sensor_occipital": 1.0256692861145669,
+        "source_motor": 1.0123090479929155,
+        "source_occipital": 1.0291331036584639,
+        "passed": false
+      },
+      "Iowa | aligned": {
+        "site": "Iowa",
+        "mapping": "aligned",
+        "true_motor": 5.209932327270508,
+        "motor_share_of_C3C4_variance": 0.08024900146618535,
+        "sensor_motor": 1.113620988951213,
+        "sensor_occipital": 1.0876298326290084,
+        "source_motor": 1.631309063141689,
+        "source_occipital": 1.054616677451747,
+        "passed": false
+      },
+      "New Mexico | aligned": {
+        "site": "New Mexico",
+        "mapping": "aligned",
+        "true_motor": 5.209932327270508,
+        "motor_share_of_C3C4_variance": 0.08024900146618535,
+        "sensor_motor": 1.1233462938727188,
+        "sensor_occipital": 1.0710570554724363,
+        "source_motor": 1.616943024714799,
+        "source_occipital": 1.068379105001333,
+        "passed": false
+      },
+      "San Diego | aligned": {
+        "site": "San Diego",
+        "mapping": "aligned",
+        "true_motor": 5.209932327270508,
+        "motor_share_of_C3C4_variance": 0.08024900146618535,
+        "sensor_motor": 1.1041007498299868,
+        "sensor_occipital": 1.0906487747775673,
+        "source_motor": 1.5355581672742298,
+        "source_occipital": 1.0458067686460195,
+        "passed": false
+      }
+    },
+    "noise_frac": 0.3,
+    "w_bc": 4.0,
+    "passed_by_mapping": {
+      "physical": false,
+      "aligned": false
+    },
+    "passed": false
+  }
+}

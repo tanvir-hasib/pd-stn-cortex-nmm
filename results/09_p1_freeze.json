@@ -1,0 +1,14 @@
+{
+  "nm": {
+    "file": "09_p1_predictions_nm.npz",
+    "sha256": "9cbd348739e080b012e1e416274d0340ed0177a5f7169397d989326b6e379ff2",
+    "n_patients": 24,
+    "max_abs_d_pred": 0.009167228825390339
+  },
+  "ucsd": {
+    "file": "09_p1_predictions_ucsd.npz",
+    "sha256": "d66cafca69c8756f30a93885241322259499ff6e1a915efabe045743db1a7df7",
+    "n_patients": 13,
+    "max_abs_d_pred": 0.010168496519327164
+  }
+}
