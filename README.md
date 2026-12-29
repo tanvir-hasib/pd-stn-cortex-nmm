@@ -9,7 +9,7 @@ Tanvir Hasib (1), Parameswari Shunmugam (2), Vijayakumar Vengadasalam (1, corres
 
 Code and results for the manuscript of the same project (not yet peer reviewed).
 
-**Status of the analyses.** The study was not pre-registered. The plan was changed nine times; every change is written
+**Status of the analyses.** The study was not pre-registered. The plan was changed eleven times; every change is written
 at the top of the notebook concerned and listed in the paper's supplement (Table S1).
 
 **Companion study.** The STN-GPe circuit and the fit it builds on: https://github.com/tanvir-hasib/pd-stn-circuit-sbi
@@ -37,6 +37,7 @@ at the top of the notebook concerned and listed in the paper's supplement (Table
 | 18 | route ceiling at the motor cortex, and the London cohort |
 | 19 | Berlin cohort and the three cohorts together |
 | 20 | do STN and cortical beta change together? |
+| 21, 22 | stronger routes, other model constants, and checks of the scalp result; **added after all patient results were known** |
 
 ## Data
 
@@ -63,7 +64,7 @@ values and patient codes from Oxford are not shared here, so two outputs of note
 ## Figures of the paper
 
     cd paper_figures
-    python make_figures.py          # Figures 1-7 and S1-S3, into figures/paper/
+    python make_figures.py          # Figures 1-7 and S1-S5, into figures/paper/
     python make_figures.py 2 5 S1   # only some of them
 
 Every number is read from `results/` or computed from the source tables. Figures 6 and 7 need the Berlin Source Data

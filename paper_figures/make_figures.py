@@ -1,4 +1,4 @@
-"""Draws the paper's figures (1-7 and S1-S3) into figures/paper/.
+"""Draws the paper's figures (1-7 and S1-S5) into figures/paper/.
 
     python make_figures.py                         all figures
     python make_figures.py 2 5 S1                  some of them
@@ -287,78 +287,100 @@ def fig3():
 
 # ================================================================ Figure 4: scalp visibility (notebook 16b)
 def fig4():
-    r = load("16b_q1")
-    q = {k: [pick(r["contrasts"], levodopa=k, g=g) for g in G] for k in LEVO}
+    """Planned test (g <= 1, notebook 16b) and later simulations (g = 2 and 4, notebook 22)."""
+    r, n22 = load("16b_q1"), load("22_stronger_routes_and_scalp")
+    gs = np.array([0.25, 0.5, 0.75, 1, 2, 4])
+    q = {k: [pick(n22["covariance"], levodopa=k, g=g, covariance="Ledoit-Wolf") for g in gs] for k in LEVO}
+    n = {k: [pick(n22["patients"], levodopa=k, g=g)["at_least_patients"] for g in gs] for k in LEVO}
+    noise = [max(pick(n22["null"], levodopa=k, g=g)["null_95"] for k in LEVO) for g in gs]
     control = r["control"]["D"]
-    fig, ax = plt.subplots(1, 3, figsize=(W - 0.1, 2.8), gridspec_kw=dict(width_ratios=[1.25, 0.9, 1]), layout="constrained")
+    fig, ax = plt.subplots(1, 3, figsize=(W - 0.1, 2.95), gridspec_kw=dict(width_ratios=[1.35, 0.95, 1]), layout="constrained")
 
     a = ax[0]
     for j, k in enumerate(LEVO):
         d, up = np.array([c["D"] for c in q[k]]), np.array([c["upper95"] for c in q[k]])
-        a.errorbar(G + (j - 1) * 0.035, d, yerr=[np.zeros(len(G)), up - d], fmt=MK[k], color=LEVO[k], ms=5, mec="k", mew=0.5, lw=1.4, label=LBL[k])
-    a.plot(G, [max(q[k][i]["floor"] for k in LEVO) for i in range(len(G))], color=GREY, ls=":", lw=1.4, label="Simulation noise")
+        a.errorbar(gs * 2 ** ((j - 1) * 0.13), d, yerr=[np.zeros(len(gs)), up - d], fmt=MK[k], color=LEVO[k], ms=5, mec="k", mew=0.5, lw=1.4, label=LBL[k])
+    a.plot(gs, noise, color=GREY, ls=":", lw=1.4, label="Simulation noise")
     a.axhline(0.2, color="k", ls="--", lw=1)
-    a.text(0.02, 0.209, "Visibility threshold", fontsize=7.5)
+    a.text(0.195, 0.208, "Threshold", fontsize=7.5)
     a.plot([0.5], [control], "D", color=CTX, ms=6, mec="k", mew=0.6)
-    a.text(0.56, control - 0.009, "Cortical control", fontsize=7.5, color=CTX)
-    a.set(xlim=(0, 1.1), ylim=(0, 0.56), xticks=[0, 0.25, 0.5, 0.75, 1], ylabel="Scalp EEG change $D$")
+    a.text(0.58, control - 0.009, "Cortical control", fontsize=7.5, color=CTX)
+    a.set(ylim=(0, 0.72), ylabel="Scalp EEG change $D$")
     a.legend(loc="upper left", fontsize=7.5, ncols=2, columnspacing=1, handletextpad=0.3, borderaxespad=0, labelspacing=0.3)
 
-    for a, key in ((ax[1], "stn_beta_ratio"), (ax[2], "pairs_80pct")):
-        for k in LEVO:
-            a.plot(G, [c[key] for c in q[k]], "-" + MK[k], color=LEVO[k], ms=5, mec="k", mew=0.5, lw=1.2)
-        a.set(xlim=(0.15, 1.1), xticks=G)
-        a.set_xticks(G, ["0.25", "0.50", "0.75", "1.00"])
+    for k in LEVO:
+        ax[1].plot(gs, [c["stn_beta_ratio"] for c in q[k]], "-" + MK[k], color=LEVO[k], ms=5, mec="k", mew=0.5, lw=1.2)
+        ax[2].plot(gs, n[k], "-" + MK[k], color=LEVO[k], ms=5, mec="k", mew=0.5, lw=1.2)
     ax[1].axhline(1, color=GREY, lw=0.8, ls=":")
     ax[1].set(ylim=(0, 1.08), ylabel="STN beta power, ON / OFF")
-    z = stats.norm.ppf(0.975) + stats.norm.ppf(0.8)
-    ax[2].axhline((z / control) ** 2, color=CTX, lw=1.1, ls="-.")
-    ax[2].text(0.17, 60, "Cortical control", fontsize=7.5, color=CTX)
+    c = pick(n22["patients"], levodopa="cortical control")["at_least_patients"]
+    ax[2].axhline(c, color=CTX, lw=1.1, ls="-.")
+    ax[2].text(0.21, c * 1.15, "Cortical control", fontsize=7.5, color=CTX)
     ax[2].set_yscale("log")
-    ax[2].set_ylim(20, 40000)
-    ax[2].set_yticks([100, 1000, 10000], ["100", "1k", "10k"])
-    ax[2].set_ylabel("Patient pairs for 80% power")
+    ax[2].set_ylim(6, 4000)
+    ax[2].set_yticks([10, 30, 100, 300, 1000, 3000], ["10", "30", "100", "300", "1k", "3k"])
+    ax[2].set_ylabel("Smallest number of patients\n(80% power)")
     for a in ax:
+        a.axvspan(1.41, 5.6, color=BASE, zorder=0, lw=0)
+        a.set_xscale("log", base=2)
+        a.set_xlim(0.18, 5.6)
+        a.set_xticks(gs, ["0.25", "0.5", "", "1", "2", "4"])
+        a.minorticks_off()
         a.set_xlabel("Route strength $g$")
-    letters(ax, (-0.2, -0.28, -0.27))
+    letters(ax, (-0.2, -0.28, -0.36))
     return fig
 
 
-# ================================================================ Figure 5: route ceiling (notebook 18)
+# ================================================================ Figure 5: how much reaches motor cortex (notebooks 21, 22)
 def fig5():
-    table = load("18_prediction")["table"]
-    stn = pick(load("19_three_cohorts")["pooled"], region="STN")
-    measures = {q["measure"] for q in table}
-    bare = next(m for m in measures if "bare" in m)
-    above = next(m for m in measures if "above" in m)
-    fig, ax = plt.subplots(1, 3, figsize=(W - 0.1, 2.7), gridspec_kw=dict(width_ratios=[1, 1, 1.05]), layout="constrained")
-    for a, band, t in zip(ax[:2], ("high", "full"), ("20–30 Hz", "13–35 Hz")):
-        for me, ls in ((bare, "-"), (above, ":")):
-            for k in ("matched", "strongest"):
-                y = [pick(table, band=band, measure=me, levodopa=k, g=g)["change"] for g in G]
-                a.plot(G, y, ls=ls, marker=MK[k], color=LEVO[k], mfc=LEVO[k] if me == bare else "white", ms=5, mew=0.9, lw=1.2)
-        a.axhline(CEIL[band], color=CEILC, ls="--", lw=1.3)
-        a.axhline(0, color=GREY, lw=0.6)
-        a.text(0.24, CEIL[band] - 0.00085, f"Route ceiling {minus(CEIL[band], 4)}", fontsize=7.5, color=CEILC)
-        a.set(ylim=(-0.0138, 0.0012), xlim=(0.18, 1.07), xlabel="Route strength $g$", title=t)
-        a.set_xticks(G, ["0.25", "0.50", "0.75", "1.00"])
-    ax[0].set_ylabel("Change of motor-cortex beta\n(log$_{10}$ units)")
-    h = [plt.Line2D([], [], color=LEVO[k], marker=MK[k], ms=5, label=f"{k.capitalize()}, {n}", **s) for k in ("matched", "strongest")
-         for n, s in (("bare", {}), ("with background", dict(mfc="white", ls=":")))]
-    fig.legend(handles=h, loc="outside lower left", ncols=4, fontsize=7.5, columnspacing=1.2, handletextpad=0.4)
+    n21, n22 = load("21_ceiling_robustness"), load("22_stronger_routes_and_scalp")
+    gs = np.array([1, 1.5, 2, 3, 4, 6, 8, 12])
+    fig, ax = plt.subplots(1, 3, figsize=(W - 0.1, 3.0), gridspec_kw=dict(width_ratios=[1, 1.2, 1.1]), layout="constrained")
+
+    a = ax[0]
+    for g, c, mk in ((8, "#5E1F0C", "D"), (4, CTX, "s"), (1, "#E3A48F", "o")):
+        r = pick(n22["A"], levodopa="strongest", g=g)
+        y = [-r[k] for k in ("STN_pct", "GPi_pct", "thalamus_pct", "M1_pct")]
+        a.plot(range(4), y, "-" + mk, color=c, ms=5, mec="k", mew=0.5, lw=1.3, label=f"$g$ = {g}")
+    a.set_xticks(range(4), ["STN", "GPi", "Thala-\nmus", "Motor\ncortex"])
+    a.set(ylim=(0, 40), xlim=(-0.35, 3.35), ylabel="Fall of beta power, 13–35 Hz (%)")
+    a.legend(loc="lower left", fontsize=7.5, handletextpad=0.4, borderaxespad=0.2)
+
+    a = ax[1]
+    for k in ("matched", "strongest"):
+        r = [pick(n22["A"], levodopa=k, g=g) for g in gs]
+        y, lo, hi = (100 * np.array([x[c] for x in r]) for c in ("ratio", "ratio_lo", "ratio_hi"))
+        a.errorbar(gs, y, yerr=[y - lo, hi - y], color=LEVO[k], lw=1.2, elinewidth=1.1)
+        for g, v, x in zip(gs, y, r):
+            a.plot([g], [v], MK[k], color=LEVO[k], mfc=LEVO[k] if x["intact"] else "white", ms=5, mec="k" if x["intact"] else LEVO[k], mew=0.5 if x["intact"] else 1.1, zorder=3)
+    full = [r for r in n22["B"] if r["inhibition"] == "full range"]
+    for rows, dx, mk, c in ((full, 1.13, "P", SCP), (n21["C"], 1.27, "X", NMC)):
+        a.plot([r["g"] * dx for r in rows], [100 * r["ratio"] for r in rows], mk, color=c, ms=6, mec="k", mew=0.5, zorder=4)
+    a.axhline(50, color="k", ls="--", lw=1)
+    a.text(0.93, 51.3, "Half of the STN effect", fontsize=7.5)
+    a.set(ylim=(0, 80), ylabel="Share of the STN effect in motor cortex (%)")
+    h = [plt.Line2D([], [], color=LEVO[k], marker=MK[k], ms=5, mec="k", mew=0.5, label=k.capitalize()) for k in ("matched", "strongest")]
+    h += [plt.Line2D([], [], color=c, marker=mk, ls="", ms=6, mec="k", mew=0.5, label=t) for mk, c, t in (("P", SCP, "Any inhibition"), ("X", NMC, "Random constants"))]
+    a.legend(handles=h, loc="upper left", fontsize=7.5, ncols=2, columnspacing=0.8, handletextpad=0.3, borderaxespad=0, labelspacing=0.3)
 
     a = ax[2]
-    rows = [("Route ceiling,\n20–30 Hz", CEIL["high"], CEILC, None), ("Route ceiling,\n13–35 Hz", CEIL["full"], CEILC, None),
-            ("STN in patients,\n13–35 Hz", stn["pooled"], STN, (stn["lo95"], stn["hi95"]))]
-    for i, (_, v, c, e) in enumerate(rows):
-        a.barh(2 - i, v, color=c, height=0.55, alpha=0.9)
-        if e:
-            a.plot(e, [2 - i] * 2, color="k", lw=1.4)
-        a.text((e[0] if e else v) - 0.002, 2 - i, f"−{100 * (1 - 10**v):.1f}%", va="center", ha="right", fontsize=7.5)
-    a.set_yticks([2, 1, 0], [q[0] for q in rows])
-    a.set(xlim=(-0.1, 0), xticks=[-0.09, -0.06, -0.03, 0], xlabel="Change of beta (log$_{10}$ units)")
-    a.axvline(0, color="k", lw=0.8)
-    letters(ax, (-0.38, -0.2, -0.45), 1.03)
+    for key, ls, mk, t in (("ceiling_high_pct", "--", "v", "20–30 Hz"), ("ceiling_full_pct", "-", "o", "13–35 Hz")):
+        r = [pick(n22["A"], levodopa="strongest", g=g) for g in gs]
+        y = [x[key] for x in r]
+        a.plot(gs, y, ls=ls, color=CEILC, lw=1.3, label=f"Route ceiling, {t}")
+        for g, v, x in zip(gs, y, r):
+            a.plot([g], [v], mk, color=CEILC, mfc=CEILC if x["intact"] else "white", ms=5, mew=0.9)
+        a.plot([1], [100 * (10 ** CEIL["high" if "high" in key else "full"] - 1)], "o", ms=11, mfc="none", mec="k", mew=0.9)
+    a.text(1.28, -1.7, "fixed in advance", fontsize=7.5, va="center")
+    a.set(ylim=(-20, 0), yticks=[0, -5, -10, -15, -20], ylabel="Change of motor-cortex beta (%)")
+    a.legend(loc="lower left", fontsize=7.5, borderaxespad=0.1, handletextpad=0.4)
+    for a in ax[1:]:
+        a.set_xscale("log", base=2)
+        a.set_xlim(0.85, 14.5)
+        a.set_xticks(gs, ["1", "", "2", "", "4", "", "8", "12"])
+        a.minorticks_off()
+        a.set_xlabel("Route strength $g$")
+    letters(ax, (-0.27, -0.22, -0.25), 1.0)
     return fig
 
 
@@ -426,12 +448,12 @@ def fig6():
     forest(a4, rows, [CEIL["full"]] * 8)
     a4.set(title="13–35 Hz", xlim=(-0.24, 0.14), ylim=(-0.6, 7.6))
     a4.axhline(3.5, color=LG, lw=0.8)
-    rows = [(f"Cortex  London ({n_lo})", triplet(pick(london, site="M1", band="high")), CTX, "o"),
-            (f"Cortex  Berlin ({n_be})", ci(change(b.band("cortex", 20, 30))), CTX, "o"),
-            ("  relative power", triplet(alt[0]), CTX, "s"), ("  5–60 Hz fit", triplet(alt[1]), CTX, "s")]
+    rows = [(f"London ({n_lo})", triplet(pick(london, site="M1", band="high")), CTX, "o"),
+            (f"Berlin ({n_be})", ci(change(b.band("cortex", 20, 30))), CTX, "o"),
+            ("Berlin, relative power", triplet(alt[0]), CTX, "s"), ("Berlin, 5–60 Hz fit", triplet(alt[1]), CTX, "s")]
     forest(a5, rows, [CEIL["high"]] + [CEIL["full"]] * 3)  # notebook 19 used the lower of the two ceilings
     a5.set(title="Cortex, 20–30 Hz (primary band)", xlim=(-0.1, 0.145), ylim=(-1.9, 3.6))
-    h = [plt.Line2D([], [], color=CEILC, ls="--", lw=1.4, label="Route ceiling"), plt.Line2D([], [], color="k", ls=":", lw=1.1, label="Half of Düsseldorf STN drop")]
+    h = [plt.Line2D([], [], color=CEILC, ls="--", lw=1.4, label="Route ceiling at $g$ = 1"), plt.Line2D([], [], color="k", ls=":", lw=1.1, label="Half of Düsseldorf STN drop")]
     a5.legend(handles=h, loc="lower right", fontsize=7.5, borderaxespad=0)
     letters((a1, a2, a3, a4, a5), (-0.3, -0.2, -0.3, -0.45, -0.52), 1.03)
     return fig
@@ -569,12 +591,68 @@ def figS3():
     return fig
 
 
-FIGURES = {"1": fig1, "2": fig2, "3": fig3, "4": fig4, "5": fig5, "6": fig6, "7": fig7, "S1": figS1, "S2": figS2, "S3": figS3}
+
+
+# ================================================================ Figure S4: ceiling fixed in advance (notebook 18)
+def figS4():
+    table = load("18_prediction")["table"]
+    measures = {q["measure"] for q in table}
+    bare = next(m for m in measures if "bare" in m)
+    above = next(m for m in measures if "above" in m)
+    fig, ax = plt.subplots(1, 2, figsize=(5.6, 2.8), layout="constrained")
+    for a, band, t in zip(ax[:2], ("high", "full"), ("20–30 Hz", "13–35 Hz")):
+        for me, ls in ((bare, "-"), (above, ":")):
+            for k in ("matched", "strongest"):
+                y = [pick(table, band=band, measure=me, levodopa=k, g=g)["change"] for g in G]
+                a.plot(G, y, ls=ls, marker=MK[k], color=LEVO[k], mfc=LEVO[k] if me == bare else "white", ms=5, mew=0.9, lw=1.2)
+        a.axhline(CEIL[band], color=CEILC, ls="--", lw=1.3)
+        a.axhline(0, color=GREY, lw=0.6)
+        a.text(0.24, CEIL[band] - 0.00085, f"Route ceiling {minus(CEIL[band], 4)}", fontsize=7.5, color=CEILC)
+        a.set(ylim=(-0.0138, 0.0012), xlim=(0.18, 1.07), xlabel="Route strength $g$", title=t)
+        a.set_xticks(G, ["0.25", "0.50", "0.75", "1.00"])
+    ax[0].set_ylabel("Change of motor-cortex beta\n(log$_{10}$ units)")
+    h = [plt.Line2D([], [], color=LEVO[k], marker=MK[k], ms=5, label=f"{k.capitalize()}, {n}", **s) for k in ("matched", "strongest")
+         for n, s in (("bare", {}), ("with background", dict(mfc="white", ls=":")))]
+    fig.legend(handles=h, loc="outside lower left", ncols=2, fontsize=7.5, columnspacing=1.2, handletextpad=0.4)
+
+    letters(ax, (-0.32, -0.2), 1.03)
+    return fig
+
+
+# ================================================================ Figure S5: one constant at a time (notebook 21)
+def figS5():
+    r = load("21_ceiling_robustness")
+    rows = sorted(r["B"], key=lambda q: q["change"])
+    names = {"D1 to GPi": "D1 to GPi", "Split: thalamus-cortex gain": "Split of $g$: gain thalamus→cortex"}
+    fig, a = plt.subplots(figsize=(5.8, 6.6), layout="constrained")
+    pc = lambda v: 100 * (10 ** v - 1)
+    n = len(rows)
+    for i, q in enumerate(rows):
+        ref = q["setting"] == "reference"
+        a.plot([pc(q["lo95"]), pc(q["hi95"])], [n - 1 - i] * 2, color="k" if ref else GREY, lw=1.4)
+        a.plot([q["M1_pct"]], [n - 1 - i], "D" if ref else "o", color="k" if ref else CTX, ms=5.5 if ref else 4.5, mec="k", mew=0.5)
+    lab = []
+    for q in rows:
+        t = "Constants of the paper" if q["setting"] == "reference" else q["setting"].replace(" to ", "→").replace(" x", " ×")
+        for k, v in names.items():
+            t = t.replace(k, v)
+        lab.append(t[0].upper() + t[1:])
+    a.set_yticks(range(n), lab[::-1])
+    a.axvline(0, color=GREY, lw=0.8, ls=":")
+    a.axvline(pc(CEIL["full"]), color=CEILC, ls="--", lw=1.3)
+    a.axvline(pc(r["R2_limit"]), color="k", ls=":", lw=1.1)
+    a.set(ylim=(-0.8, n + 1.1), xlim=(-6.5, 0.4), xlabel="Change of motor-cortex beta, 13–35 Hz (%)")
+    a.text(pc(CEIL["full"]) + 0.07, n - 0.2, "Ceiling fixed in advance", fontsize=7.5, color=CEILC)
+    a.text(pc(r["R2_limit"]) - 0.07, n + 0.25, "Twice\nthe ceiling", fontsize=7.5, ha="right", va="center")
+    return fig
+
+
+FIGURES = {"1": fig1, "2": fig2, "3": fig3, "4": fig4, "5": fig5, "6": fig6, "7": fig7, "S1": figS1, "S2": figS2, "S3": figS3, "S4": figS4, "S5": figS5}
 
 
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("which", nargs="*", help="1-7, S1-S3; all if left out")
+    p.add_argument("which", nargs="*", help="1-7, S1-S5; all if left out")
     p.add_argument("--berlin", help="path of the Berlin Source Data zip (figures 6 and 7)")
     arg = p.parse_args(argv)
     BERLIN["path"] = arg.berlin
