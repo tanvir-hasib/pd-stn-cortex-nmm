@@ -3,9 +3,10 @@
 A whole-brain neural mass model of Parkinson's disease, tested with subthalamic (STN) and cortical recordings made
 OFF and ON levodopa.
 
-Tanvir Hasib (1), Parameswari Shunmugam (2), Vijayakumar Vengadasalam (1, corresponding author).
+Tanvir Hasib (1), Parameswari Shunmugam (2), Kalai Arasu Muthusamy (3), Vijayakumar Vengadasalam (1, corresponding author).
 (1) Centre for Advanced Analytics, Faculty of Computing and Informatics, Multimedia University, Malaysia.
 (2) General Studies Department, Sultan Salahuddin Abdul Aziz Shah Polytechnic, Malaysia.
+(3) Division of Neurosurgery, Department of Surgery, Faculty of Medicine, University of Malaya, Malaysia.
 
 Code and results for the manuscript of the same project (not yet peer reviewed).
 
