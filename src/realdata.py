@@ -1,5 +1,5 @@
 """
-Real-data preprocessing: the pd-eeg-crosssite pipeline (Hasib, npj Parkinson's Disease, under revision),
+Real-data preprocessing: the pd-eeg-crosssite pipeline (Hasib, manuscript in preparation),
 copied unchanged so that both papers process the recordings identically.
 Source: github.com/tanvir-hasib/pd-eeg-crosssite, notebooks/pd_crosssite_paper.ipynb (cells 4-9).
 
